@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>软路由与 OpenWrt 透明代理实战指南：旁路由拓扑、OpenClash/HomeProxy 配置与全家设备无感科学上网 | 梯子指南</title>
+  <meta name="description" content="手把手教你搭建家庭软路由与OpenWrt透明代理环境：深入解析主路由与旁路由网络拓扑区别、HomeProxy与OpenClash内核选型、Fake-IP与国内白名单分流优化，以及解决Apple TV、PS5、Switch与智能电视无感科学上网的常见DNS环路与DHCP配置坑点，打造全家设备高速稳定的出海网关。">
+  <link rel="canonical" href="https://tizizhan.org/kb/router-openwrt-proxy-guide.html">
+  <meta name="keywords" content="软路由翻墙, OpenWrt透明代理, 旁路由配置, OpenClash教程, HomeProxy, Apple TV科学上网, PS5加速">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="sticky-header">
+    <div class="container header-row">
+      <a href="../index.html" class="site-brand"><span class="brand-glyph">◈</span><span>梯子指南</span></a>
+      <nav class="site-nav">
+        <a href="../index.html#recommended" class="nav-link">推荐机场</a>
+        <a href="../ai-tools/index.html" class="nav-link">AI 软件</a>
+        <a href="index.html" class="nav-link active">知识库</a>
+        <a href="../posts/index.html" class="nav-link">科普文章</a>
+        <a href="../faq/index.html" class="nav-link">机场 FAQ</a>
+        <a href="../coupons/index.html" class="nav-link">机场优惠券</a>
+        <a href="../links/index.html" class="nav-link">友情链接</a>
+        <a href="../about/index.html" class="nav-link">关于我们</a>
+      </nav>
+      <div class="header-status-box"><span class="patina-dot"></span><span>家庭网关工程</span></div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="article-two-cols">
+      
+      <!-- TOC Aside -->
+      <aside class="toc-aside">
+        <div class="toc-title">目录导航 // TOC</div>
+        <ul class="toc-list">
+          <li><a href="#topology">一、 主路由 vs 旁路由两大经典拓扑</a></li>
+          <li><a href="#plugins">二、 OpenClash 与 HomeProxy 插件选型</a></li>
+          <li><a href="#four-steps">三、 旁路由 OpenWrt 核心配置 4 步避坑</a></li>
+          <li><a href="#hardware-line">四、 软路由硬件与高并发专线搭配建议</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <article class="content-body">
+        <div style="font-family:var(--font-mono); font-size:0.75rem; color:var(--text-patina); margin-bottom:12px;">
+          <a href="../index.html">HOME</a> / <a href="index.html">KB</a> / <span>ROUTER-OPENWRT-PROXY-GUIDE</span>
+        </div>
+        <h1>软路由与 OpenWrt 透明代理实战指南：旁路由拓扑、OpenClash/HomeProxy 配置与全家设备无感科学上网</h1>
+        <div style="display:flex; gap:16px; flex-wrap:wrap; font-family:var(--font-mono); font-size:0.75rem; color:var(--text-dim); margin-bottom:24px; padding-bottom:12px; border-bottom:1px solid var(--border-patina);">
+          <span>DATE: 2026-12-05</span>
+          <span>TAG: #软路由 #OpenWrt #透明代理 #OpenClash #旁路由</span>
+          <span>WORD COUNT: 约 1,350 字</span>
+        </div>
+
+        <p class="article-lead">
+          当你的家庭网络里同时拥有手机、电脑、iPad、Apple TV、PS5、Nintendo Switch 以及各类海外智能家居设备时，逐台安装代理客户端不仅繁琐，而且游戏主机与流媒体电视盒子根本无法原生运行 Clash 或 Shadowrocket。在局域网网关层部署一台运行 <strong>OpenWrt 的软路由（透明代理网关）</strong>，是实现全家设备无感科学上网的终极工程方案。
+        </p>
+
+        <h2 id="topology">一、 家庭透明代理两大经典拓扑：主路由 vs 旁路由</h2>
+        <ul>
+          <li><strong>1. 主路由一体模式（适合极客与新装宽带）：</strong><br>
+          连接方式：光猫（桥接） → OpenWrt 软路由（拨号 + 透明代理） → 无线 Mesh AP。优点是网络链路最简洁、无二次 NAT、性能损耗最低；缺点是一旦折腾配置出错或重启，全家立刻断网。</li>
+          <li><strong>2. 旁路由单臂网关模式（最推荐新手与家庭用户）：</strong><br>
+          连接方式：光猫 → 硬路由主路由（正常拨号与 Wi-Fi） → OpenWrt 旁路由（单网线接主路由 LAN 口）。优点是<strong>高度容错、互不干扰</strong>：只需要海外加速的设备（Apple TV、电脑、PS5）将网关指向旁路由 IP，家人日常设备继续走主路由，彻底杜绝家庭断网焦虑。</li>
+        </ul>
+
+        <h2 id="plugins">二、 2026 OpenWrt 两大主流代理插件选型</h2>
+        <div class="data-table-container" style="margin:20px 0;">
+          <table class="data-matrix-table" style="width:100%; border-collapse:collapse; font-size:0.85rem;">
+            <thead>
+              <tr style="border-bottom:2px solid var(--border-bronze); text-align:left;">
+                <th style="padding:10px;">插件名称</th>
+                <th style="padding:10px;">底层内核</th>
+                <th style="padding:10px;">内存建议</th>
+                <th style="padding:10px;">易用性</th>
+                <th style="padding:10px;">核心优势</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid var(--border-patina);">
+                <td style="padding:10px;"><strong>OpenClash</strong></td>
+                <td style="padding:10px;">Mihomo (Clash.Meta)</td>
+                <td style="padding:10px;">≥ 512MB RAM</td>
+                <td style="padding:10px;">★★★★★</td>
+                <td style="padding:10px;">直接复用机场 Clash 订阅，内置图形化分流策略组，生态最成熟</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border-patina);">
+                <td style="padding:10px;"><strong>HomeProxy</strong></td>
+                <td style="padding:10px;">Sing-box</td>
+                <td style="padding:10px;">≥ 256MB RAM</td>
+                <td style="padding:10px;">★★★★☆</td>
+                <td style="padding:10px;">OpenWrt nftables 深度适配，内存占用极低，原生支持 Hysteria2</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="four-steps">三、 旁路由 OpenWrt 核心配置 4 步避坑清单</h2>
+        <ol>
+          <li><strong>固定旁路由 LAN 口静态 IP：</strong> 进入 OpenWrt 后台 <code>网络 → 接口 → LAN</code>，协议设为“静态地址”。假设主路由为 <code>192.168.1.1</code>，旁路由设为同网段 <code>192.168.1.2</code>，网关指向 <code>192.168.1.1</code>，DNS 填写 <code>223.5.5.5</code>。</li>
+          <li><strong>务必关闭旁路由 DHCP 服务（头号踩坑点）：</strong> 在 LAN 接口底部的 DHCP 选项卡中勾选<strong>“忽略此接口”</strong>，避免局域网出现双 DHCP 服务器冲突导致设备无法获取 IP。</li>
+          <li><strong>开启 Fake-IP 模式与 DNS 劫持：</strong> 在 OpenClash 插件设置中推荐选择 <strong>Fake-IP（增强）模式</strong> 并开启 DNS 劫持，彻底杜绝本地运营商 DNS 污染，确保 Apple TV 解锁 Netflix 4K 及 PS5 正常联机。详情可参考 <a href="dns-leak-protection.html">《DNS 泄漏与污染终极防御指南》</a>。</li>
+          <li><strong>合理处理 IPv6 流量分流：</strong> 若上游机场节点不支持 IPv6 出口，建议在旁路由与插件中关闭 IPv6 代理转发或屏蔽 AAAA 解析，防止设备优先走本地直连 IPv6 导致翻墙失效。</li>
+        </ol>
+
+        <h2 id="hardware-line">四、 软路由硬件与高并发专线搭配建议</h2>
+        <p>
+          软路由只是本地算力与流量调度中心，<strong>决定全家看 4K 视频是否缓冲、游戏主机联机是否掉线的核心，依然是上游机场的专线品质</strong>。
+        </p>
+        <p>
+          对于多设备同时在线的家庭场景，建议搭配支持<strong>不限设备数或高并发的 IEPL/IPLC 专线</strong>（如 <a href="../reviews/kosing-review.html">可信云</a>、<a href="../reviews/kuaili-review.html">快狸专线</a>），并在 OpenClash 中配置 <code>fallback</code> 自动容灾备用策略组，真正实现一次配置、全年无感畅游全球网络。
+        </p>
+
+        <!-- Internal Slot -->
+        <div class="internal-recommend-slot">
+          <div class="slot-text-group">
+            <div class="slot-heading">🏠 为你的软路由挑选一条不限设备的高速专线</div>
+            <div class="slot-desc">本站精选多款支持家庭多设备并发、提供标准 Clash/Sing-box 订阅的稳定专线机场。</div>
+          </div>
+          <a href="../coupons/index.html" class="btn-ancient btn-primary-bronze">
+            领取家庭专线专属优惠码 →
+          </a>
+        </div>
+
+        <h2>相关推荐阅读</h2>
+        <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:10px; font-size:0.9rem;">
+          <li>📖 <a href="dns-leak-protection.html" style="color:var(--accent-verdigris);">网络安全：DNS 泄漏与污染终极防御指南（Fake-IP 与 DoH 实战） →</a></li>
+          <li>📖 <a href="clash-nodes-management.html" style="color:var(--accent-verdigris);">进阶策略：Clash 策略组工程与 Fallback 自动容灾切换配置 →</a></li>
+          <li>🔬 <a href="../posts/hysteria2-vs-vless-reality-vs-trojan.html" style="color:var(--accent-verdigris);">协议对比：Hysteria2 vs VLESS-Reality vs Trojan 晚高峰实测 →</a></li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom-bar">
+      <div>© 2026 梯子指南. 家庭网络与软路由知识库专栏.</div>
+      <a href="../index.html#recommended" style="color:var(--accent-verdigris);">精选稳定专线推荐 →</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

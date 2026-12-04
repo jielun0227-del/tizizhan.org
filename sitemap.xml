@@ -350,4 +350,18 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- 三大主流代理协议终极对比 -->
+  <url>
+    <loc>https://tizizhan.org/posts/hysteria2-vs-vless-reality-vs-trojan.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- 软路由与 OpenWrt 透明代理实战指南 -->
+  <url>
+    <loc>https://tizizhan.org/kb/router-openwrt-proxy-guide.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
