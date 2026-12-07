@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>梯子指南 - 2026 稳定专线机场评测与科学上网技术博客</title>
+    <link>https://tizizhan.org/</link>
+    <description>专注2026稳定机场推荐、IPLC/IEPL专线晚高峰实测、全平台客户端配置教程与AI流媒体解锁评测。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://tizizhan.org/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>机场审计与日志是什么？“无审计机场”的隐私边界与安全核验 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/airport-audit-privacy.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/airport-audit-privacy.html</guid>
+      <description>深度解析机场审计与用户隐私安全原理：全面揭秘机场内容审计规则、连接访问日志、订阅Token令牌机制与节点出口IP可见信息的真实边界，教你如何核对服务商隐私协议而非盲目相信绝对匿名宣传，并提供有效保护科学上网个人隐私数据的实操建议、分流防护与自检防御策略，确保出海翻墙数据资产与身份安全无虞。</description>
+    </item>
+    <item>
+      <title>机场和 VPN 有什么区别？协议、客户端与隐私责任一次讲清 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/airport-vs-vpn.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/airport-vs-vpn.html</guid>
+      <description>深度对比商业机场订阅与传统商业VPN服务的网络拓扑模式、客户端底层传输协议、隐私安全机制与选购策略。全面剖析Shadowsocks/V2Ray等代理协议与WireGuard/OpenVPN虚拟专用网在流量混淆伪装、抗封锁能力及应用场景上的核心差异，结合丢包延迟实测数据助你做出最科学理性的科学上网工具决策。</description>
+    </item>
+    <item>
+      <title>安卓翻墙必备工具：Clash Meta for Android 与分流配置避坑全书 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/android-clash.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/android-clash.html</guid>
+      <description>Android安卓手机翻墙客户端完全配置指南：从Clash Meta for Android官方正版下载安装、节点订阅链接一键拉取、常见订阅更新失败自检排错，到绕过大陆白名单分流、应用程序独立代理筛选与手游低延迟UDP模式调优全流程实操教程，告别卡顿断连困扰，轻松在安卓移动设备上畅享丝滑高速的全球互联网络体验。</description>
+    </item>
+    <item>
+      <title>ChatGPT 与 Claude 封号降智与 IP 风控全解：纯净住宅 IP、家宽双 ISP 与防风控配置指南 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/chatgpt-claude-ip-risk-control.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/chatgpt-claude-ip-risk-control.html</guid>
+      <description>系统解析2026年OpenAI ChatGPT出现降智、Access Denied与Anthropic Claude账号封控的底层风控逻辑：深入辨析机房广播IP、原生住宅IP与双ISP家宽出口，提供Clash策略组固定节点、防DNS与WebRTC泄漏排查及日常养号自检清单。</description>
+    </item>
+    <item>
+      <title>Clash 节点筛选与策略组进阶：自动测速故障切换与住宅原生节点绑定工程 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/clash-nodes-management.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/clash-nodes-management.html</guid>
+      <description>深入Clash策略组高级工程配置：全面剖析url-test自动健康检查与故障无感倒换、fallback灾备容错机制及load-balance负载均衡策略。手把手教你编写自定义规则配置文件，实现海外AI、流媒体与住宅原生节点智能分流绑定，大幅提升梯子使用效率与稳定表现，彻底告别频繁手动切换节点的繁琐操作困扰。</description>
+    </item>
+    <item>
+      <title>DNS 泄漏与污染终极防御指南：DoH/DoT 加密配置与 Fake-IP/TUN 模式网络安全工程 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/dns-leak-protection.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/dns-leak-protection.html</guid>
+      <description>深度剖析科学上网过程中的DNS泄漏与投毒污染隐患：全面对比传统UDP 53端口明文传输、DoH与DoT加密解析底层原理，深入拆解Clash Fake-IP虚拟映射与TUN全局流量接管机制。手把手指导全平台用户正确配置防泄漏分流规则与实测自检，彻底杜绝真实出海访问记录暴露，全面防御中间人劫持与风控封锁。</description>
+    </item>
+    <item>
+      <title>免费节点靠谱吗？免费科学上网节点的安全性与稳定性全面检查 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/free-nodes-security.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/free-nodes-security.html</guid>
+      <description>全面揭秘公共免费翻墙节点的严重安全风险与防范指南：深度剖析运营主体不明、出口IP多人混用易触发风控、中间人嗅探劫持与频繁断连失效等重大隐患，提供专业网络流量抓包自检排查方法，指导你如何以最低成本安全合规试用靠谱的商业专线机场服务，避免个人核心账号被封、密码泄露及设备中毒等严重网络安全事故。</description>
+    </item>
+    <item>
+      <title>香港机场节点怎么选？低延迟、入口拥塞与出口用途深度拆解 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/hk-nodes-guide.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/hk-nodes-guide.html</guid>
+      <description>香港翻墙节点选购与配置实操避坑指南：全面解析香港节点在日常网页极速浏览、跨境外贸业务与海外中文服务中的低延迟优势，指导如何从运营商入口可达性、晚高峰骨干网国际拥塞状况及出口原生住宅IP属性综合验证节点真实表现，避免贪图低价踩入劣质香港中转陷阱，教你用科学测速方法挑选出真正高速稳定的高品质香港专线。</description>
+    </item>
+    <item>
+      <title>iOS小火箭 (Shadowrocket) 零基础图文教程：正版下载、一键订阅与规则配置 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/ios-shadowrocket.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/ios-shadowrocket.html</guid>
+      <description>苹果iOS小火箭（Shadowrocket）零基础全流程配置教程：包含海外Apple ID正版购买下载避坑指南、节点订阅链接一键批量导入、规则/全局/直连核心分流模式深度解析、ChatGPT与海外流媒体规则优化技巧，并附常见超时故障排查方案与稳定专线推荐，帮助苹果手机与iPad用户快速实现无缝稳定的科学上网环境。</description>
+    </item>
+    <item>
+      <title>Mac机场客户端全解析：Clash Verge / Mihomo Party 规则分流与 DNS 泄露解决 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/mac-clash.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/mac-clash.html</guid>
+      <description>苹果Mac电脑翻墙客户端专业配置长文：深入对比Clash Verge Rev与Mihomo Party两大现代客户端的优劣，手把手解决macOS系统级DNS污染防泄露设置、TUN虚拟网卡全局接管与Apple Silicon M芯片功耗调优，助你打造极致流畅的Mac科学上网环境，告别终端无法加速难题。</description>
+    </item>
+    <item>
+      <title>2026 高速机场节点怎么选？协议、专线与科学上网节点全景总览 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/node-selection-framework.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/node-selection-framework.html</guid>
+      <description>科学严谨的机场节点选择五层工程模型：将代理节点系统拆解为本地接入层、跨国跨境传输层、落地出口网络、加密传输协议与套餐计费模式，指导用户针对日常网页浏览、4K/8K超高清视频流媒体、AI对话及跨境外贸办公等多样化场景建立长效复测与科学选型评估标准，让你彻底摆脱盲目测速选点的认知误区，选出最适合自己的线路。</description>
+    </item>
+    <item>
+      <title>晚高峰科学上网节点为什么变慢？拥塞、丢包与复测方法 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/peak-hours-congestion.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/peak-hours-congestion.html</guid>
+      <description>晚高峰科学上网卡顿与丢包全面排查与根因分析指南：教你从本地家庭Wi-Fi频段、国内运营商入口互联互通、国际骨干网出口拥塞、落地服务器负载到目标网站限流分段精准定位瓶颈，建立可量化复现的测速监控流程，有效解决夜晚黄金时段网速断崖式下跌难题，并推荐针对性缓解晚高峰拥塞的企业级IPLC内网专线解决方案。</description>
+    </item>
+    <item>
+      <title>软路由与 OpenWrt 透明代理实战指南：旁路由拓扑、OpenClash/HomeProxy 配置与全家设备无感科学上网 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/router-openwrt-proxy-guide.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/router-openwrt-proxy-guide.html</guid>
+      <description>手把手教你搭建家庭软路由与OpenWrt透明代理环境：深入解析主路由与旁路由网络拓扑区别、HomeProxy与OpenClash内核选型、Fake-IP与国内白名单分流优化，以及解决Apple TV、PS5、Switch与智能电视无感科学上网的常见DNS环路与DHCP配置坑点，打造全家设备高速稳定的出海网关。</description>
+    </item>
+    <item>
+      <title>订阅地址完全指南：订阅转换原理、防投毒安全审计与更新报错解决 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/subscription-address-guide.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/subscription-address-guide.html</guid>
+      <description>机场订阅链接与配置地址深度科普指南：详细解读Base64编码、YAML文件与JSON配置结构格式，深度揭示免费第三方公共订阅转换网站的投毒篡改与敏感隐私泄露风险，并附全平台客户端订阅拉取失败、更新超时与节点无法显示的系统排错自检清单，手把手教你安全管理订阅链接并掌握搭建本地安全订阅转换工具的核心方法。</description>
+    </item>
+    <item>
+      <title>V2RayNG 零基础配置全解：协议手动添加与订阅更新报错排查 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/v2rayng-tutorial.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/v2rayng-tutorial.html</guid>
+      <description>Android安卓经典代理工具V2RayNG超详细配置教程：图文详解从机场订阅地址一键更新拉取节点、VLESS/VMess/Trojan各主流协议手动扫码添加、分流绕过大陆局域网应用设置，到常见节点延迟超时排错技巧，帮助新手用户轻松掌握安卓科学上网核心技能，实现低资源占用、高稳定性的跨境外网极速访问与影音娱乐体验。</description>
+    </item>
+    <item>
+      <title>Windows加速器配置教程：Clash Verge Rev 内存占用优化与 TUN 虚拟网卡实战 | 梯子指南</title>
+      <link>https://tizizhan.org/kb/windows-accelerator.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/kb/windows-accelerator.html</guid>
+      <description>Windows系统加速器客户端专业配置长文：手把手教你正确安装配置现代轻量级Clash Verge Rev客户端、开启TUN模式虚拟网卡完美接管系统全局流量、彻底根治Windows系统下DNS污染与网卡冲突，并内置优质企业级IPLC内网专线节点选购指南与优化技巧，解决开发环境命令行与系统更新无法代理的烦恼。</description>
+    </item>
+    <item>
+      <title>4K不卡顿的底层奥秘：跨境网络拥塞窗口机制、丢包重传与专线加速原理 | 梯子指南</title>
+      <link>https://tizizhan.org/posts/4k-smooth-playback.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/posts/4k-smooth-playback.html</guid>
+      <description>深入剖析为什么梯子看4K视频经常卡顿缓冲：全面揭秘国际骨干网晚高峰QoS惩罚机制、TCP丢包拥塞控制算法（BBR与CUBIC）的物理差异、UDP游戏加速超低抖动调优方案，以及企业级IPLC物理内网专线如何从底层根治丢包并实现超高清视频秒开的硬核原理解析，彻底告别看YouTube和Netflix频繁转圈的糟糕体验。</description>
+    </item>
+    <item>
+      <title>ChatGPT加速器与 Claude专用节点：告别 Access Denied，提升 Github 与谷歌搜索效率 | 梯子指南</title>
+      <link>https://tizizhan.org/posts/chatgpt-claude-accelerator.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/posts/chatgpt-claude-accelerator.html</guid>
+      <description>AI与出海开发者网络深度调优指南：手把手教你解决ChatGPT报Access Denied拒绝访问与Claude账号封控检测难题，优化Git与GitHub终端克隆拉取速度，彻底消除Google搜索频繁弹出人机验证码困扰，并精选高品质防风控海外办公专线，全方位保障AI对话与出海研发办公高效顺畅运行。</description>
+    </item>
+    <item>
+      <title>便宜好用的性价比机场推荐：月付10元以内与不限时按量付费备用节点盘点 | 梯子指南</title>
+      <link>https://tizizhan.org/posts/cheap-backup-airports.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/posts/cheap-backup-airports.html</guid>
+      <description>盘点2026年便宜好用的高性价比机场与不限时按量付费备用节点：针对学生党、轻度用户与防失联备用需求，系统性深度横向实测测评月付10元以内低门槛套餐、永久有效流量包与企业级IEPL双活专线。核心重点推荐高性价比快狸机场，提供专属折上折优惠码与多端一键配置教程，助你省钱避坑彻底告别敏感期断网失联困扰。</description>
+    </item>
+    <item>
+      <title>2026 主流科学上网客户端横向大比拼：Clash Verge Rev vs Sing-box vs Surge vs Shadowrocket 全维度对比 | 梯子指南</title>
+      <link>https://tizizhan.org/posts/clash-verge-vs-singbox-vs-surge.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/posts/clash-verge-vs-singbox-vs-surge.html</guid>
+      <description>深度横向全面对比2026年四大主流科学上网客户端：从底层内核性能开销、内存占用、TUN虚拟网卡规则分流、Hysteria2等新一代协议支持到全平台适配与新手友好度展开全景测评。手把手指导用户根据Windows、macOS、iOS与Android不同生态挑选最契合的代理工具，助你构建高速顺畅稳定的出海网络。</description>
+    </item>
+    <item>
+      <title>2026 三大主流代理协议终极对比：Hysteria2 vs VLESS-Reality vs Trojan 抗封锁与晚高峰实测 | 梯子指南</title>
+      <link>https://tizizhan.org/posts/hysteria2-vs-vless-reality-vs-trojan.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/posts/hysteria2-vs-vless-reality-vs-trojan.html</guid>
+      <description>深入横向测评2026三大主流翻墙代理协议：全面对比Hysteria2、VLESS-Reality与Trojan在晚高峰弱网穿透、抗DPI深度包检测、网络延迟抖动、运营商UDP限速及移动端功耗上的核心差异。结合多地实测数据给出游戏加速、4K流媒体与跨境办公场景选型建议，助你挑选最稳定高效的专线协议。</description>
+    </item>
+    <item>
+      <title>专线机场完全指南：深入剖析 IPLC 与 IEPL 的物理架构差异、抗封锁原理与选线逻辑 | 梯子指南</title>
+      <link>https://tizizhan.org/posts/iplc-vs-iepl-explained.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/posts/iplc-vs-iepl-explained.html</guid>
+      <description>专线机场核心技术硬核科普：深入浅出全面解析点对点物理IPLC与二层以太网IEPL的物理链路区别、为什么真正内网专线不过GFW国家防火墙、晚高峰零丢包原理与高昂成本模型，并附普通公网中转与真专线的防坑甄别方法与高性价比专线机场选购推荐指南，帮助出海用户花明白钱、选对稳定高速不过墙的优质跨境线路。</description>
+    </item>
+    <item>
+      <title>2026 机场线路架构横评：IPLC 内网专线 vs IEPL 以太网专线 vs BGP 公网中转实测对比 | 梯子指南</title>
+      <link>https://tizizhan.org/posts/iplc-vs-iepl-vs-bgp-transit.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/posts/iplc-vs-iepl-vs-bgp-transit.html</guid>
+      <description>深度横向对比2026三大主流机场线路架构：全面拆解IPLC物理内网专线、IEPL二层以太网专线与BGP公网中转在跨国传输路径、晚高峰丢包率、敏感期抗干扰能力、真实成本及真假专线甄别方法上的本质差异，结合多地实测场景为你提供高性价比选线决策指南。</description>
+    </item>
+    <item>
+      <title>Netflix机场与 Disney+ 观看实战：住宅原生 IP、广播 IP 鉴别与 TikTok 养号指南 | 梯子指南</title>
+      <link>https://tizizhan.org/posts/netflix-disney-unlock.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/posts/netflix-disney-unlock.html</guid>
+      <description>全球流媒体与海外社媒深度解锁实战指南：深入辨析机房广播IP与原生住宅家庭宽带IP的根本区别、Netflix 4K非自制剧全区解锁判定规则与Disney+登录报错排查，以及TikTok跨境外贸运营养号防封控防限流网络环境搭建策略，助你畅享全球顶级流媒体视听体验，轻松攻克流媒体全区解锁与海外社媒风控限制难题。</description>
+    </item>
+    <item>
+      <title>核心大词专题中枢：2026 机场推荐、AI流媒体解锁、便宜备用与专线协议集群 | 梯子指南</title>
+      <link>https://tizizhan.org/topics/</link>
+      <guid isPermaLink="true">https://tizizhan.org/topics/</guid>
+      <description>梯子指南全站核心大词专题中枢：按搜索意图系统整合2026稳定机场推荐、ChatGPT与Netflix流媒体原生解锁、月付10元以内便宜与不限时备用节点、IPLC与IEPL专线协议横评及全平台客户端配置集群，助你快速定位最契合的科学上网解决方案与深度实测报告。</description>
+    </item>
+    <item>
+      <title>2026 稳定机场推荐与科学上网梯子选购总览：IPLC/IEPL专线梯队与防跑路准则 | 梯子指南</title>
+      <link>https://tizizhan.org/topics/airport-recommendation.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/topics/airport-recommendation.html</guid>
+      <description>2026稳定机场推荐与科学上网梯子选购权威专题：基于电信联通移动晚高峰实测，按旗舰IPLC内网专线、高性价比IEPL双活专线与低门槛备用节点划分推荐梯队。串联17家独立深度评测、客户端配置教程与防跑路避坑准则，助你快速选出高速低丢包的长期稳定主力机场。</description>
+    </item>
+    <item>
+      <title>便宜好用的性价比机场与不限时按量备用节点专题：月付10元以内精选 | 梯子指南</title>
+      <link>https://tizizhan.org/topics/cheap-backup-nodes.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/topics/cheap-backup-nodes.html</guid>
+      <description>专注便宜机场、高性价比月付套餐与不限时按量付费备用节点的核心专题：针对学生党、轻度查阅用户及防失联容灾需求，横向梳理极连云9.9元IPLC、快狸15元IEPL双活、瞬云与星尘永久有效流量包，并附Clash自动容灾切换教程与独家优惠码。</description>
+    </item>
+    <item>
+      <title>ChatGPT/Claude AI 专用机场与 Netflix/Disney+ 流媒体原生解锁专题 | 梯子指南</title>
+      <link>https://tizizhan.org/topics/streaming-ai-unlock.html</link>
+      <guid isPermaLink="true">https://tizizhan.org/topics/streaming-ai-unlock.html</guid>
+      <description>专注ChatGPT、Claude防封号防降智与Netflix 4K、Disney+、TikTok全区解锁核心专题：深度解析纯净原生住宅IP、家宽双ISP出口、客户端防DNS泄漏与分流规则工程，汇总支持AI与流媒体满血解锁的优质专线机场评测与实战排查指南。</description>
+    </item>
+  </channel>
+</rss>

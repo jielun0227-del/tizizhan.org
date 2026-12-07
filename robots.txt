@@ -1,23 +1,28 @@
 # robots.txt — 梯子指南 (tizizhan.org)
-# Generated: 2026-10-11
+# Updated: 2026-12-07
 
 User-agent: *
 Allow: /
 
-# 允许爬取所有核心内容页面
+# 允许爬取所有核心内容与专题页面
 Allow: /index.html
-Allow: /ai-tools/
-Allow: /kb/
-Allow: /posts/
-Allow: /faq/
-Allow: /coupons/
+Allow: /topics/
 Allow: /reviews/
+Allow: /posts/
+Allow: /kb/
 Allow: /docs/
+Allow: /ai-tools/
+Allow: /coupons/
+Allow: /faq/
+Allow: /links/
 Allow: /about/
 Allow: /privacy/
+Allow: /sitemap.html
+Allow: /feed.xml
 
-# 禁止爬取静态资源目录（无 SEO 价值）
+# 禁止爬取静态资源与构建源文件目录
 Disallow: /assets/
+Disallow: /src/
 
 # Sitemap 位置
 Sitemap: https://tizizhan.org/sitemap.xml
