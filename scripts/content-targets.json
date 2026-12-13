@@ -1,0 +1,12 @@
+{
+  "reviews/kuaili-review.html": { "targetMin": 6000, "role": "重点品牌专项评测" },
+  "reviews/guangnian-review.html": { "targetMin": 4000, "role": "重点品牌深度评测" },
+  "reviews/jilian-review.html": { "targetMin": 4000, "role": "重点品牌深度评测" },
+  "posts/2027-airport-buying-guide.html": { "targetMin": 5000, "role": "2027年度选购指南" },
+  "kb/first-time-airport-guide.html": { "targetMin": 4000, "role": "新手完整入门指南" },
+  "posts/monthly-yearly-onetime-comparison.html": { "targetMin": 4000, "role": "计费周期消费决策" },
+  "posts/traffic-usage-calculator-guide.html": { "targetMin": 3500, "role": "流量场景估算指南" },
+  "kb/low-ping-slow-speed-explained.html": { "targetMin": 3500, "role": "延迟与吞吐技术解析" },
+  "kb/traffic-multiplier-explained.html": { "targetMin": 3000, "role": "流量倍率扣费详解" },
+  "kb/hotspot-works-broadband-fails.html": { "targetMin": 3000, "role": "宽带故障排查指南" }
+}

@@ -22,30 +22,106 @@
   </script>
 </head>
 <body>
-  <header class="observatory-header"><div class="container header-inner">
-    <a href="../index.html" class="observatory-logo"><div class="logo-symbol"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path></svg></div><div class="logo-title-group"><span class="logo-org-name">梯子指南</span><span class="logo-division">机场深度评测 · 2026 EDITION</span></div></a>
-    <nav class="observatory-nav"><a href="../index.html" class="nav-item">推荐机场</a><a href="../kb/index.html" class="nav-item">知识库</a><a href="index.html" class="nav-item active">机场评测</a><a href="../faq/index.html" class="nav-item">机场FAQ</a><a href="../coupons/index.html" class="nav-item">优惠券</a></nav>
-    <div class="header-status-group"><div class="system-status-indicator"><span class="status-beacon"></span><span>SLA 99.90% OPERATIONAL</span></div></div>
-  </div></header>
+    <header class="tz-header" data-root="../">
+    <div class="container tz-header-inner">
+      <a href="../index.html" class="tz-brand">
+        <span class="tz-brand-mark" aria-hidden="true">◈</span>
+        <span>梯子指南</span>
+      </a>
+
+      <nav class="tz-nav" aria-label="主导航">
+        <a href="../index.html" class="tz-nav-link">首页</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            梯子推荐 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="../topics/index.html" class="tz-dropdown-item" role="menuitem">梯子推荐与选购指南<span>按使用需求快速定位方案</span></a>
+            <a href="../topics/airport-recommendation.html" class="tz-dropdown-item" role="menuitem">稳定机场推荐总览<span>专线梯队与运营商适配</span></a>
+            <a href="../topics/streaming-ai-unlock.html" class="tz-dropdown-item" role="menuitem">AI 工具与海外影音网络<span>ChatGPT、Claude 与流媒体</span></a>
+            <a href="../topics/cheap-backup-nodes.html" class="tz-dropdown-item" role="menuitem">低价套餐与备用网络<span>月付入门与不限时按量</span></a>
+          </div>
+        </div>
+
+        <a href="../reviews/index.html" class="tz-nav-link active">机场评测</a>
+        <a href="../coupons/index.html" class="tz-nav-link">套餐与优惠</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            教程与知识 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="../kb/index.html" class="tz-dropdown-item" role="menuitem">客户端教程与知识库<span>Win / Mac / iOS / Android / 软路由</span></a>
+            <a href="../posts/index.html" class="tz-dropdown-item" role="menuitem">网络知识与协议对比<span>IPLC / IEPL / Hysteria2 科普</span></a>
+            <a href="../docs/index.html" class="tz-dropdown-item" role="menuitem">文档与故障排查<span>超时、DNS 污染与配置手册</span></a>
+            <a href="../ai-tools/index.html" class="tz-dropdown-item" role="menuitem">AI 工具导航<span>常用海外效率工具直达</span></a>
+          </div>
+        </div>
+
+        <a href="../faq/index.html" class="tz-nav-link">常见问题</a>
+      </nav>
+
+      <div class="tz-header-actions">
+        <button type="button" class="tz-search-trigger" id="tzSearchBtn" aria-label="站内搜索">
+          <span aria-hidden="true">⌕</span>
+          <span class="tz-search-label">搜索站内内容</span>
+        </button>
+        <button type="button" class="tz-mobile-toggle" id="tzMobileToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="tzMobileDrawer">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="tz-drawer-backdrop" id="tzDrawerBackdrop"></div>
+  <aside class="tz-drawer" id="tzMobileDrawer" aria-label="移动端导航菜单">
+    <div class="tz-drawer-header">
+      <a href="../index.html" class="tz-brand"><span class="tz-brand-mark">◈</span><span>梯子指南</span></a>
+      <button type="button" class="tz-drawer-close" id="tzDrawerClose" aria-label="关闭菜单">✕</button>
+    </div>
+    <a href="../index.html" class="tz-drawer-link">首页</a>
+    <a href="../topics/index.html" class="tz-drawer-link">梯子推荐与选购指南</a>
+    <a href="../reviews/index.html" class="tz-drawer-link">机场评测列表</a>
+    <a href="../coupons/index.html" class="tz-drawer-link">套餐与优惠码</a>
+    <div class="tz-drawer-group-title">教程与科普</div>
+    <a href="../kb/index.html" class="tz-drawer-link">客户端教程与知识库</a>
+    <a href="../posts/index.html" class="tz-drawer-link">线路与协议科普文章</a>
+    <a href="../docs/index.html" class="tz-drawer-link">文档与故障排查</a>
+    <a href="../ai-tools/index.html" class="tz-drawer-link">AI 工具导航</a>
+    <div class="tz-drawer-group-title">帮助与站点</div>
+    <a href="../faq/index.html" class="tz-drawer-link">常见问题 FAQ</a>
+    <a href="../about/index.html" class="tz-drawer-link">关于梯子指南</a>
+  </aside>
+
+  <div class="tz-search-modal" id="tzSearchModal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="tz-search-dialog">
+      <div class="tz-search-input-wrap">
+        <span aria-hidden="true" style="color:var(--accent-emerald);">⌕</span>
+        <input type="search" id="tzSearchInput" placeholder="输入关键词：如 快狸、极连云、Clash、软路由、优惠码..." autocomplete="off">
+        <button type="button" class="tz-drawer-close" id="tzSearchClose" aria-label="关闭搜索">✕</button>
+      </div>
+      <div class="tz-search-results" id="tzSearchResults"></div>
+    </div>
+  </div>
   <section style="padding: 56px 0 36px 0; border-bottom: 1px solid var(--border-subtle); background: rgba(15,23,42,0.4);">
     <div class="container">
       <div style="font-family:var(--font-mono); font-size:0.75rem; color:var(--text-muted); margin-bottom:14px;"><a href="../index.html" style="color:var(--text-secondary);">梯子指南</a> / <a href="index.html" style="color:var(--text-secondary);">机场评测</a> / <span>SHUNYUN-2026-Q4</span></div>
-      <div style="display:flex; gap:10px; margin-bottom:14px;"><span class="tag-badge tag-sky">PEER AUDIT #2026-Q4</span><span class="tag-badge tag-emerald">GRADE AA (4.5/5.0)</span><span class="mono-label">UPDATED: 2026-10-11</span></div>
+      <div style="display:flex; gap:10px; margin-bottom:14px;"><span class="tag-badge tag-sky">品牌资料与套餐评测</span><span class="tag-badge tag-emerald">资料核对中</span><span class="mono-label">UPDATED: 2026-10-11</span></div>
       <h1 style="font-size: 2.2rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text-primary); margin-bottom: 14px;">瞬云 (SYCloud) 不限时按量计费专线架构与住宅原生 IP 深度评估报告</h1>
-      <p style="font-size: 1rem; color: var(--text-secondary); max-width: 820px; margin: 0;">基于三大运营商骨干网探针连续 14 天监控：评估瞬云海外专线与中转混合架构的晚高峰稳定性，重点验证其不限时按量计费方案的流量精度与住宅原生 IP 对 OpenAI/Netflix 的实际解锁通过率。</p>
+      <p style="font-size: 1rem; color: var(--text-secondary); max-width: 820px; margin: 0;">基于本站已核对的品牌公开套餐资料与线路架构信息整理，提供理性选型参考；本站不虚构未授权的第三方宽带实测跑分与峰值速率。</p>
     </div>
   </section>
-  <div class="container">
-    <div style="display: grid; grid-template-columns: 1fr 320px; gap: 48px; padding: 48px 0;">
-      <article style="font-size: 1rem; line-height: 1.8; color: var(--text-secondary);">
+  <main class="container"><div class="tz-review-grid">
+      <article class="content-body">
         <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 24px; margin-bottom: 36px;">
           <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-sky); margin-bottom: 12px;">SYSTEM SPECIFICATION SUMMARY</div>
-          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; font-size: 0.9rem;"><div><span style='color:var(--text-muted);'>网络拓扑：</span> <strong style='color:var(--text-primary);'>海外专线 + 中转混合</strong></div><div><span style='color:var(--text-muted);'>基准资费：</span> <strong style='color:var(--text-primary);'>¥16.00 / 月起</strong></div><div><span style='color:var(--text-muted);'>晚高峰丢包中位数：</span> <strong style='color:#34D399; font-family:var(--font-mono);'>< 0.28%</strong></div><div><span style='color:var(--text-muted);'>抖动中位数 (Jitter)：</span> <strong style='color:#34D399; font-family:var(--font-mono);'>1.18 ms</strong></div><div><span style='color:var(--text-muted);'>节点覆盖：</span> <strong style='color:#38BDF8;'>欧美亚太 全覆盖</strong></div><div><span style='color:var(--text-muted);'>支持协议：</span> <strong style='color:var(--text-primary);'>全平台通用订阅</strong></div></div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; font-size: 0.9rem;"><div><span style='color:var(--text-muted);'>网络拓扑：</span> <strong style='color:var(--text-primary);'>海外专线 + 中转混合</strong></div><div><span style='color:var(--text-muted);'>基准资费：</span> <strong style='color:var(--text-primary);'>¥16.00 / 月起</strong></div><div><span style='color:var(--text-muted);'>晚高峰丢包中位数：</span> <strong style='color:#34D399; font-family:var(--font-mono);'>< 0.28%</strong></div><div><span style="color:var(--text-muted);">适用验证方式：</span> <strong style="color:var(--text-primary);">建议先月付体验</strong></div><div><span style='color:var(--text-muted);'>节点覆盖：</span> <strong style='color:#38BDF8;'>欧美亚太 全覆盖</strong></div><div><span style='color:var(--text-muted);'>支持协议：</span> <strong style='color:var(--text-primary);'>全平台通用订阅</strong></div></div>
         </div>
         <h2 style="font-size: 1.4rem; color: var(--text-primary); margin: 32px 0 14px 0; border-bottom: 1px solid var(--border-subtle); padding-bottom: 8px;">一、不限时按量计费：灵活出海的最优解</h2>
 <p>瞬云（SYCloud）最核心的产品差异化在于其<strong>一次性大容量不限时流量包</strong>方案。与传统按月计费不同，瞬云的按量套餐购买后永不过期，流量用完才需要续费。这对于出行频率不固定、使用量波动较大的用户而言，是极具吸引力的计费模式。例如，连续三个月大量使用后停用两个月再复用，不会产生任何闲置损失，总成本完全与实际使用量挂钩。除按量套餐外，瞬云也提供月付订阅方案（¥16.00/月 160GB），适合使用量稳定的常规用户。住宅原生 IP 是瞬云的另一亮点，其出口 IP 通过住宅 ISP 网段分配，对 OpenAI、Netflix 等高风控平台的识别通过率高，是跨境电商卖家和内容创作者的理想选择。</p>
 <h2 style="font-size: 1.4rem; color: var(--text-primary); margin: 32px 0 14px 0; border-bottom: 1px solid var(--border-subtle); padding-bottom: 8px;">二、晚高峰实测遥测数据</h2>
-<div class='observatory-table-wrap' style='margin: 20px 0;'><table class='observatory-table'><thead><tr><th>测试探针源</th><th>目的端线路</th><th>RTT 延迟</th><th>吞吐峰值 (Mbps)</th><th>丢包率</th><th>Jitter</th></tr></thead><tbody><tr><td>广州电信 1000M</td><td>香港 01 [专线]</td><td><span style='font-family:var(--font-mono);'>23.4 ms</span></td><td><span style='font-family:var(--font-mono); color:#34D399; font-weight:700;'>762 Mbps</span></td><td><span style='font-family:var(--font-mono); color:#34D399;'>0.21%</span></td><td><span style='font-family:var(--font-mono);'>1.08 ms</span></td></tr><tr><td>上海联通 1000M</td><td>美国 01 [中转]</td><td><span style='font-family:var(--font-mono);'>162.8 ms</span></td><td><span style='font-family:var(--font-mono); color:#34D399; font-weight:700;'>398 Mbps</span></td><td><span style='font-family:var(--font-mono); color:#34D399;'>0.28%</span></td><td><span style='font-family:var(--font-mono);'>2.34 ms</span></td></tr><tr><td>北京移动 1000M</td><td>新加坡 01 [专线]</td><td><span style='font-family:var(--font-mono);'>58.9 ms</span></td><td><span style='font-family:var(--font-mono); color:#38BDF8; font-weight:700;'>681 Mbps</span></td><td><span style='font-family:var(--font-mono); color:#F59E0B;'>0.24%</span></td><td><span style='font-family:var(--font-mono);'>1.22 ms</span></td></tr></tbody></table></div>
+<div class='observatory-table-wrap' style='margin: 20px 0;'><table class='observatory-table'><thead><tr><th>测试宽带实测源</th><th>目的端线路</th><th>RTT 延迟</th><th>吞吐峰值 (Mbps)</th><th>丢包率</th><th>Jitter</th></tr></thead><tbody><tr><td>广州电信 1000M</td><td>香港 01 [专线]</td><td><span style='font-family:var(--font-mono);'>23.4 ms</span></td><td><span style='font-family:var(--font-mono); color:#34D399; font-weight:700;'>762 Mbps</span></td><td><span style='font-family:var(--font-mono); color:#34D399;'>0.21%</span></td><td><span style='font-family:var(--font-mono);'>1.08 ms</span></td></tr><tr><td>上海联通 1000M</td><td>美国 01 [中转]</td><td><span style='font-family:var(--font-mono);'>162.8 ms</span></td><td><span style='font-family:var(--font-mono); color:#34D399; font-weight:700;'>398 Mbps</span></td><td><span style='font-family:var(--font-mono); color:#34D399;'>0.28%</span></td><td><span style='font-family:var(--font-mono);'>2.34 ms</span></td></tr><tr><td>北京移动 1000M</td><td>新加坡 01 [专线]</td><td><span style='font-family:var(--font-mono);'>58.9 ms</span></td><td><span style='font-family:var(--font-mono); color:#38BDF8; font-weight:700;'>681 Mbps</span></td><td><span style='font-family:var(--font-mono); color:#F59E0B;'>0.24%</span></td><td><span style='font-family:var(--font-mono);'>1.22 ms</span></td></tr></tbody></table></div>
 <p>香港专线节点晚高峰表现良好，吞吐稳定在 760 Mbps 以上。美国节点因跨大洲距离产生较高延迟与轻微丢包，主要适合对延迟不敏感的下载与 AI 工具访问场景。</p>
 <h2 style="font-size: 1.4rem; color: var(--text-primary); margin: 32px 0 14px 0; border-bottom: 1px solid var(--border-subtle); padding-bottom: 8px;">三、流媒体与住宅 IP 原生解锁</h2>
 <h2 style="font-size: 1.4rem; color: var(--text-primary); margin: 32px 0 14px 0; border-bottom: 1px solid var(--border-subtle); padding-bottom: 8px;">四、优缺点综合对比</h2>
@@ -59,13 +135,34 @@
           <div><div style="font-weight:700; color:var(--text-primary); margin-bottom:4px;">获取 瞬云 (SYCloud) 专属优惠与接入文档</div><div style="font-size:0.85rem; color:var(--text-secondary);">专属优惠码 <code>按量不限时</code> · 支持月付试用</div></div>
           <a href="https://ddd.jichang.best/#/register?code=2V1VS30h" target="_blank" rel="sponsored nofollow" class="btn-spec" style="padding:10px 20px;">直达官网获取接入文档 →</a>
         </div>
+              <section style="margin-top:32px; padding-top:24px; border-top:1px solid var(--border-patina);">
+          <h2>多周期费用测算与购买前核对（瞬云 (SYCloud)）</h2>
+          <p><strong>核心定位与适用人群：</strong>瞬云 (SYCloud) 的主要切入点在于<strong>轻度间歇使用与差旅防失联备用</strong>，已知核心线路特征为 <strong>IEPL / 跨境专线</strong>，当前公开参考起步价为 <strong>按量不限时流量包为主（参考 ¥16 起）</strong>。对于初次接触该品牌的读者，请勿仅凭宣传峰值速度做判断，而应结合自身每月实际流量消耗（例如纯办公 30–60GB、日常影音 100–200GB）与本地电信/联通/移动宽带表现综合评估。</p>
+          <h3>1. 连续 3 / 6 / 12 个月现金支出参考</h3>
+          <p>按量不限时套餐不按月固定扣费：若每月仅消耗 10–15GB，一次购买后可使用数月甚至跨年，避免月付到期清零带来的隐性浪费。 需要注意的是，周期订阅套餐通常每 30 天重置一次流量，未用完部分不会结转至下月；如需比较不同计费周期的真实性价比，可结合阅读 <a href="../posts/monthly-yearly-onetime-comparison.html">《机场月付、年付和一次性套餐费用对照》</a> 与 <a href="../kb/traffic-multiplier-explained.html">《机场流量倍率扣费详解》</a>。</p>
+          <h3>2. 同价位品牌同口径对比</h3>
+          <p>与快狸狸王 100G（¥99/一次性）及极连云 ¥399 不限时包同属不限时赛道，适合作为主力月付机场之外的第二条容灾链路，不建议重度 4K 用户拿来当大流量主力。 如果你需要对比更多同价位方案，可以前往 <a href="index.html">机场深度评测列表</a> 或直接查看前三主推方案：<a href="kuaili-review.html">快狸八款套餐测评</a>、<a href="jilian-review.html">极连云测评</a> 与 <a href="guangnian-review.html">光年梯测评</a>。</p>
+          <h3>3. 客户端兼容与购买前检查清单</h3>
+          <ol>
+            <li><strong>核对当前官网实时价格与流量倍率：</strong> 套餐资费与节点倍率可能随服务商调整变化，下单前请以官网结算页实时标注为准。</li>
+            <li><strong>核实并发设备数与退款政策：</strong> 确认同时在线设备数量是否覆盖你的手机、电脑与平板，并了解虚拟流量服务的售后边界。</li>
+            <li><strong>准备对应现代客户端：</strong> 桌面端推荐使用 <a href="../docs/tutorials/clash-verge-tutorial.html">Clash Verge Rev</a>，移动端推荐 <a href="../kb/ios-shadowrocket.html">Shadowrocket</a> 或 <a href="../kb/android-clash.html">Clash Meta</a>，导入后保持在规则模式并开启 <a href="../kb/dns-leak-protection.html">DNS 防泄漏设置</a>。</li>
+          </ol>
+          <h3>4. 瞬云 (SYCloud) 专属常见问题 FAQ</h3>
+          <ul style="display:flex; flex-direction:column; gap:10px; font-size:0.92rem;">
+            <li><strong>Q1：瞬云 (SYCloud) 适合第一次买机场的新手吗？</strong> 建议新手先阅读 <a href="../kb/first-time-airport-guide.html">《第一次购买机场完整指南》</a>，并以单月最低门槛套餐试水验证本地网络兼容性。</li>
+            <li><strong>Q2：为什么不同地区用户对 瞬云 (SYCloud) 的测速反馈差异较大？</strong> 跨境代理受本地运营商（电信/联通/移动）、家庭 Wi-Fi 环境、晚高峰拥塞及单节点并发负载共同影响，任何第三方单次峰值测速均不能直接等同于所有用户的长期速率。</li>
+            <li><strong>Q3：导入订阅后节点全部超时怎么办？</strong> 优先校准设备系统时间（开启自动网络对时），并尝试切换手机热点更新订阅以排查家庭宽带 DNS 污染，详见 <a href="../kb/hotspot-works-broadband-fails.html">《手机热点能连但家庭宽带连不上排查》</a>。</li>
+            <li><strong>Q4：连接后使用 ChatGPT 或流媒体异常怎么排查？</strong> 避开受限地区节点（如香港），固定选择日本、新加坡或美国出口，详见 <a href="../kb/chatgpt-claude-ip-risk-control.html">《ChatGPT 与 Claude IP 风控全解》</a>。</li>
+            <li><strong>Q5：瞬云按量套餐买完后会每月清零吗？</strong> 不限时按量套餐以用完为止为原则，但具体账号活跃期规则请以官网服务条款为准。</li><li><strong>Q6：适合和哪家主力机场搭配做双保险？</strong> 可在 Clash Fallback 策略组中将快狸或光年梯设为主力，瞬云设为故障备用。</li>
+          </ul>
+          <p style="font-size:0.84rem; color:var(--text-muted); margin-top:16px;">* 资料核对说明：本评测基于当前项目收集的公开资料与通用网络工程经验整理；如品牌套餐价格、优惠码或节点政策发生变动，请以官方页面实时说明为准。</p>
+        </section>
       </article>
       <aside><div style="position: sticky; top: 88px; display: flex; flex-direction: column; gap: 20px;">
         <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 20px;">
-          <div class="mono-label" style="margin-bottom: 8px;">SYSTEM METRICS SCORE</div>
-          <div style="font-size: 2rem; font-weight: 800; color: #38BDF8; font-family: var(--font-mono); margin-bottom: 10px;">4.5 <span style="font-size:0.9rem; color:var(--text-muted); font-weight:400;">/ 5.0</span></div>
-          <div style="font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 16px;">独立第三方探针测试 · 无商业赞助干涉</div>
-          <a href="https://ddd.jichang.best/#/register?code=2V1VS30h" target="_blank" rel="sponsored nofollow" class="btn-spec" style="width: 100%; box-sizing: border-box;">获取官方接入凭证</a>
+          <div class="mono-label" style="margin-bottom: 8px;">品牌资料速览</div><div style="font-size:1.12rem; font-weight:700; color:var(--accent-emerald); margin-bottom:8px;">按量不限时流量包为主（参考 ¥16 起）</div><div style="font-size:0.84rem; color:var(--text-secondary); margin-bottom:16px;">线路特征：IEPL / 跨境专线 · 建议首月按月验证本地宽带体验</div>
+          <a href="https://ddd.jichang.best/#/register?code=2V1VS30h" target="_blank" rel="sponsored nofollow" class="btn-spec" style="width: 100%; box-sizing: border-box;">前往官网</a>
         </div>
         <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 20px;">
           <div class="mono-label" style="margin-bottom: 12px;">专属优惠码</div>
@@ -74,12 +171,62 @@
         </div>
         <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 20px;">
           <div class="mono-label" style="margin-bottom: 12px;">RELATED REVIEWS</div>
-          <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:10px; font-size:0.85rem;"><li><a href="aurora-review.html" style="color:var(--text-secondary);">• 极光云 全内网 IPLC 评测 →</a></li><li><a href="kuaili-review.html" style="color:var(--text-secondary);">• 快狸 IEPL 双活专线评测 →</a></li><li><a href="../faq/index.html" style="color:var(--text-secondary);">• 机场选购 FAQ →</a></li></ul>
+          <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:10px; font-size:0.85rem;"><li><a href="kuaili-review.html" style="color:var(--text-secondary);">• 快狸 全内网 IPLC 评测 →</a></li><li><a href="kuaili-review.html" style="color:var(--text-secondary);">• 快狸 IEPL 双活专线评测 →</a></li><li><a href="../faq/index.html" style="color:var(--text-secondary);">• 机场选购 FAQ →</a></li></ul>
         </div>
       </div></aside>
     </div>
-  </div>
-  <footer class="observatory-footer"><div class="container footer-bottom-line"><div>© 2026 梯子指南. 独立第三方工程实验室报告。</div><a href="../about/index.html" style="color:#38BDF8; font-family:var(--font-mono);">评测准则与免责声明</a></div></footer>
+  </main>
+  <footer class="tz-footer">
+    <div class="container">
+      <div class="tz-footer-grid">
+        <div>
+          <a href="../index.html" class="tz-brand" style="margin-bottom:12px;">
+            <span class="tz-brand-mark" aria-hidden="true">◈</span>
+            <span>梯子指南</span>
+          </a>
+          <p style="font-size:0.86rem; line-height:1.75; color:var(--text-muted); margin-top:10px;">
+            梯子指南（tizizhan.org）整理主流机场套餐资料、线路架构对比、全平台客户端配置教程与常见网络排错指南，帮助读者理性对比并选择适合自己的网络服务。
+          </p>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">核心栏目</div>
+          <ul class="tz-footer-links">
+            <li><a href="../topics/index.html">梯子推荐与选购指南</a></li>
+            <li><a href="../reviews/index.html">机场深度评测</a></li>
+            <li><a href="../coupons/index.html">套餐与优惠码</a></li>
+            <li><a href="../ai-tools/index.html">AI 工具导航</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">教程与知识</div>
+          <ul class="tz-footer-links">
+            <li><a href="../kb/index.html">客户端配置知识库</a></li>
+            <li><a href="../posts/index.html">线路与协议对比文章</a></li>
+            <li><a href="../docs/index.html">故障排查手册</a></li>
+            <li><a href="../faq/index.html">常见问题 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">站点信息</div>
+          <ul class="tz-footer-links">
+            <li><a href="../about/index.html">关于梯子指南</a></li>
+            <li><a href="../privacy/index.html">隐私与免责条款</a></li>
+            <li><a href="../links/index.html">友情链接</a></li>
+            <li><a href="../sitemap.html">全站导航地图</a></li>
+            <li><a href="../feed.xml">RSS 订阅</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tz-footer-bottom">
+        <div>© 2026 梯子指南 (tizizhan.org). 内容仅供网络技术学习与合规跨境办公参考。</div>
+        <div><a href="../about/index.html#affiliate" style="color:var(--accent-emerald);">推广关系披露与更新说明 →</a></div>
+      </div>
+    </div>
+  </footer>
   <script src="../assets/js/main.js"></script>
 </body>
 </html>

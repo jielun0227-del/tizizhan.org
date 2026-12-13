@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>手机热点可以连接，家庭宽带却无法使用机场怎么办？逐步排查指南 | 梯子指南</title>
+  <meta name="description" content="解决手机5G热点能正常翻墙、连上家里Wi-Fi或宽带却节点全部超时打不开网页的故障排查指南：按路由器DNS污染、IPv6优先泄漏、运营商入口阻断、光猫防火墙与本地代理残余逐步排查并验证修复。">
+  <link rel="canonical" href="https://tizizhan.org/kb/hotspot-works-broadband-fails.html">
+  <meta name="keywords" content="手机热点能用宽带不能用, 家庭宽带连不上机场, Wi-Fi节点超时, 宽带DNS污染排查">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="alternate" type="application/rss+xml" title="梯子指南 RSS" href="https://tizizhan.org/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="梯子指南">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="手机热点可以连接，家庭宽带却无法使用机场怎么办？逐步排查指南 | 梯子指南">
+  <meta property="og:description" content="解决手机5G热点能正常翻墙、连上家里Wi-Fi或宽带却节点全部超时打不开网页的故障排查指南：按路由器DNS污染、IPv6优先泄漏、运营商入口阻断、光猫防火墙与本地代理残余逐步排查并验证修复。">
+  <meta property="og:url" content="https://tizizhan.org/kb/hotspot-works-broadband-fails.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="手机热点可以连接，家庭宽带却无法使用机场怎么办？逐步排查指南 | 梯子指南">
+  <meta name="twitter:description" content="解决手机5G热点能正常翻墙、连上家里Wi-Fi或宽带却节点全部超时打不开网页的故障排查指南：按路由器DNS污染、IPv6优先泄漏、运营商入口阻断、光猫防火墙与本地代理残余逐步排查并验证修复。">  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizizhan.org/"},{"@type":"ListItem","position":2,"name":"知识库","item":"https://tizizhan.org/kb/"},{"@type":"ListItem","position":3,"name":"手机热点可以连接，家庭宽带却无法使用机场怎么办？逐步排查指南 | 梯子指南","item":"https://tizizhan.org/kb/hotspot-works-broadband-fails.html"}]},{"@type":"TechArticle","headline":"手机热点可以连接，家庭宽带却无法使用机场怎么办？逐步排查指南 | 梯子指南","description":"解决手机5G热点能正常翻墙、连上家里Wi-Fi或宽带却节点全部超时打不开网页的故障排查指南：按路由器DNS污染、IPv6优先泄漏、运营商入口阻断、光猫防火墙与本地代理残余逐步排查并验证修复。","url":"https://tizizhan.org/kb/hotspot-works-broadband-fails.html","datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"zh-CN","author":{"@type":"Organization","name":"梯子指南","url":"https://tizizhan.org/"}}]}
+  </script>
+</head>
+<body>
+  <header class="tz-header" data-root="../">
+    <div class="container tz-header-inner">
+      <a href="../index.html" class="tz-brand">
+        <span class="tz-brand-mark" aria-hidden="true">◈</span>
+        <span>梯子指南</span>
+      </a>
+
+      <nav class="tz-nav" aria-label="主导航">
+        <a href="../index.html" class="tz-nav-link">首页</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            梯子推荐 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="../topics/index.html" class="tz-dropdown-item" role="menuitem">梯子推荐与选购指南<span>按使用需求快速定位方案</span></a>
+            <a href="../topics/airport-recommendation.html" class="tz-dropdown-item" role="menuitem">稳定机场推荐总览<span>专线梯队与运营商适配</span></a>
+            <a href="../topics/streaming-ai-unlock.html" class="tz-dropdown-item" role="menuitem">AI 工具与海外影音网络<span>ChatGPT、Claude 与流媒体</span></a>
+            <a href="../topics/cheap-backup-nodes.html" class="tz-dropdown-item" role="menuitem">低价套餐与备用网络<span>月付入门与不限时按量</span></a>
+          </div>
+        </div>
+
+        <a href="../reviews/index.html" class="tz-nav-link active">机场评测</a>
+        <a href="../coupons/index.html" class="tz-nav-link">套餐与优惠</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            教程与知识 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="../kb/index.html" class="tz-dropdown-item" role="menuitem">客户端教程与知识库<span>Win / Mac / iOS / Android / 软路由</span></a>
+            <a href="../posts/index.html" class="tz-dropdown-item" role="menuitem">网络知识与协议对比<span>IPLC / IEPL / Hysteria2 科普</span></a>
+            <a href="../docs/index.html" class="tz-dropdown-item" role="menuitem">文档与故障排查<span>超时、DNS 污染与配置手册</span></a>
+            <a href="../ai-tools/index.html" class="tz-dropdown-item" role="menuitem">AI 工具导航<span>常用海外效率工具直达</span></a>
+          </div>
+        </div>
+
+        <a href="../faq/index.html" class="tz-nav-link">常见问题</a>
+      </nav>
+
+      <div class="tz-header-actions">
+        <button type="button" class="tz-search-trigger" id="tzSearchBtn" aria-label="站内搜索">
+          <span aria-hidden="true">⌕</span>
+          <span class="tz-search-label">搜索站内内容</span>
+        </button>
+        <button type="button" class="tz-mobile-toggle" id="tzMobileToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="tzMobileDrawer">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="tz-drawer-backdrop" id="tzDrawerBackdrop"></div>
+  <aside class="tz-drawer" id="tzMobileDrawer" aria-label="移动端导航菜单">
+    <div class="tz-drawer-header">
+      <a href="../index.html" class="tz-brand"><span class="tz-brand-mark">◈</span><span>梯子指南</span></a>
+      <button type="button" class="tz-drawer-close" id="tzDrawerClose" aria-label="关闭菜单">✕</button>
+    </div>
+    <a href="../index.html" class="tz-drawer-link">首页</a>
+    <a href="../topics/index.html" class="tz-drawer-link">梯子推荐与选购指南</a>
+    <a href="../reviews/index.html" class="tz-drawer-link">机场评测列表</a>
+    <a href="../coupons/index.html" class="tz-drawer-link">套餐与优惠码</a>
+    <div class="tz-drawer-group-title">教程与科普</div>
+    <a href="../kb/index.html" class="tz-drawer-link">客户端教程与知识库</a>
+    <a href="../posts/index.html" class="tz-drawer-link">线路与协议科普文章</a>
+    <a href="../docs/index.html" class="tz-drawer-link">文档与故障排查</a>
+    <a href="../ai-tools/index.html" class="tz-drawer-link">AI 工具导航</a>
+    <div class="tz-drawer-group-title">帮助与站点</div>
+    <a href="../faq/index.html" class="tz-drawer-link">常见问题 FAQ</a>
+    <a href="../about/index.html" class="tz-drawer-link">关于梯子指南</a>
+  </aside>
+
+  <div class="tz-search-modal" id="tzSearchModal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="tz-search-dialog">
+      <div class="tz-search-input-wrap">
+        <span aria-hidden="true" style="color:var(--accent-emerald);">⌕</span>
+        <input type="search" id="tzSearchInput" placeholder="输入关键词：如 快狸、极连云、Clash、软路由、优惠码..." autocomplete="off">
+        <button type="button" class="tz-drawer-close" id="tzSearchClose" aria-label="关闭搜索">✕</button>
+      </div>
+      <div class="tz-search-results" id="tzSearchResults"></div>
+    </div>
+  </div>
+  <main class="container">
+    <div class="article-two-cols">
+      <aside class="toc-aside">
+        <div class="toc-title">排查目录</div>
+        <ul class="toc-list">
+          <li><a href="#meaning">一、热点与宽带的底层差异</a></li>
+          <li><a href="#flow">二、5 步快速定位流程图</a></li>
+          <li><a href="#steps">三、6 大根因与逐步处理方法</a></li>
+          <li><a href="#control">四、多设备对照测试表</a></li>
+          <li><a href="#rollback">五、验证修复与设置回退方法</a></li>
+          <li><a href="#support">六、联系客服前要准备哪些信息</a></li>
+          <li><a href="#faq">七、常见问题 FAQ（8问）</a></li>
+        </ul>
+      </aside>
+      <article class="content-body">
+        <div class="breadcrumbs"><a href="../index.html">首页</a> <span>/</span> <a href="index.html">知识库</a> <span>/</span> <span>故障排查</span></div>
+        <h1>手机热点可以连接，家庭宽带却无法使用机场怎么办？</h1>
+        <div style="font-family:var(--font-mono); font-size:0.78rem; color:var(--text-muted); margin-bottom:20px; padding-bottom:10px; border-bottom:1px solid var(--border-patina);">发布日期：2026-12-13 · 更新日期：2026-12-13 · 分类：06 故障排查</div>
+
+        <p>当电脑连上手机 4G/5G 热点能正常打开外网，一切换回家庭宽带或路由器 Wi-Fi 就全部超时时，<strong>这已经 100% 排除了“机场跑路、套餐到期或电脑客户端彻底损坏”的可能</strong>。问题几乎一定出在你的家庭宽带线路、路由器 DNS/IPv6 设置、本地代理配置差异，或当地宽带运营商对特定中转入口域名的解析拦截上。</p>
+
+        <h2 id="meaning">一、为什么手机热点和家庭宽带会出现完全不同的结果？</h2>
+        <p>虽然你用的是同一台电脑、同一个客户端和同一条机场订阅，但切网之后底层网络栈发生了四项关键变化：第一，<strong>DNS 服务器换了</strong>（手机走蜂窝移动网 DNS，家庭宽带走光猫或路由器自动下发的省内宽带 DNS）；第二，<strong>IPv6 双栈策略不同</strong>（许多家庭宽带默认分发 IPv6 地址，而部分节点或客户端未正确接管 IPv6）；第三，<strong>中间经过了家用路由器和光猫</strong>（路由器的安全防护、家长控制、固件防火墙或旧版 NAT 规则可能拦截代理端口）；第四，<strong>运营商骨干网出口不同</strong>（比如手机是联通 5G、家里是地方移动宽带，两者访问同一中转入口的跨网质量与策略完全不同）。</p>
+
+        <h2 id="flow">二、5 步快速定位流程图</h2>
+        <figure style="margin:20px 0; padding:18px; background:var(--bg-surface); border:1px solid var(--border-patina); border-radius:16px;">
+          <figcaption style="font-weight:700; color:var(--text-primary); margin-bottom:12px; font-size:0.95rem;">图：家庭宽带连不上但手机热点正常的标准排查路径</figcaption>
+          <svg viewBox="0 0 640 150" width="100%" role="img" aria-label="宽带连不上机场的5步排查流程图">
+            <rect width="640" height="150" rx="12" fill="#0E1715"/>
+            <g font-family="sans-serif" font-size="11" text-anchor="middle">
+              <rect x="14" y="34" width="108" height="70" rx="10" fill="#131D1B" stroke="#42CFAC"/>
+              <text x="68" y="62" fill="#F1F5F4" font-weight="700">1. 刷新订阅</text>
+              <text x="68" y="82" fill="#9FB3AD">热点下先更新</text>
+              <line x1="122" y1="69" x2="140" y2="69" stroke="#42CFAC" stroke-width="1.5"/>
+
+              <rect x="140" y="34" width="108" height="70" rx="10" fill="#131D1B" stroke="#42CFAC"/>
+              <text x="194" y="62" fill="#F1F5F4" font-weight="700">2. 改公共DNS</text>
+              <text x="194" y="82" fill="#9FB3AD">223.5.5.5</text>
+              <line x1="248" y1="69" x2="266" y2="69" stroke="#42CFAC" stroke-width="1.5"/>
+
+              <rect x="266" y="34" width="108" height="70" rx="10" fill="#131D1B" stroke="#66B9D8"/>
+              <text x="320" y="62" fill="#F1F5F4" font-weight="700">3. 关 IPv6</text>
+              <text x="320" y="82" fill="#9FB3AD">排除 AAAA 冲突</text>
+              <line x1="374" y1="69" x2="392" y2="69" stroke="#66B9D8" stroke-width="1.5"/>
+
+              <rect x="392" y="34" width="108" height="70" rx="10" fill="#131D1B" stroke="#66B9D8"/>
+              <text x="446" y="62" fill="#F1F5F4" font-weight="700">4. 换入口节点</text>
+              <text x="446" y="82" fill="#9FB3AD">避开被限运营商</text>
+              <line x1="500" y1="69" x2="518" y2="69" stroke="#66B9D8" stroke-width="1.5"/>
+
+              <rect x="518" y="34" width="108" height="70" rx="10" fill="#131D1B" stroke="#D4A974"/>
+              <text x="572" y="62" fill="#F1F5F4" font-weight="700">5. 重启光猫</text>
+              <text x="572" y="82" fill="#9FB3AD">刷新宽带拨号IP</text>
+            </g>
+            <text x="16" y="132" fill="#9FB3AD" font-size="11">提示：约 70% 的家庭宽带异常可通过第 1–3 步（更新订阅 + 更换 DNS + 关闭冲突 IPv6）解决。</text>
+          </svg>
+        </figure>
+
+        <h2 id="steps">三、6 大常见根因与逐步处理方法</h2>
+        <h3>1. 宽带运营商默认 DNS 劫持或解析缓存过期</h3>
+        <p>部分地区宽带 DNS 会对机场中转域名返回错误 IP 或直接超时。<strong>处理方法：</strong> 先连手机热点更新一次最新订阅；再进入路由器后台（或电脑当前 Wi-Fi/以太网适配器属性），将 IPv4 首选与备用 DNS 手动修改为 <code>223.5.5.5</code> 与 <code>119.29.29.29</code>，并在客户端开启 <a href="dns-leak-protection.html">Fake-IP 与 DoH 加密解析</a>。</p>
+
+        <h3>2. 家庭宽带开启了 IPv6，但节点或客户端未接管 IPv6</h3>
+        <p>当家庭宽带分配了 IPv6 地址而代理客户端仅接管 IPv4 流量时，浏览器和系统会优先尝试通过 IPv6 直连海外网站，结果直接卡死超时。<strong>处理方法：</strong> 在 Clash Verge Rev 设置中关闭 IPv6，或在 Windows 网卡属性中临时取消勾选「Internet 协议版本 6 (TCP/IPv6)」后复测（macOS 可在网络设置中将 IPv6 改为“仅本地连接”）。</p>
+
+        <h3>3. 地区宽带对特定中转入口或 UDP 端口限流</h3>
+        <p>部分省份宽带（特别是部分地方移动宽带、校园网或企业内网）会对 UDP 高频连接或特定国内中转机房做跨网限流。<strong>处理方法：</strong> 在节点列表中切换到不同入口省份的节点，或者从 Hysteria2（UDP）切换为 Trojan/VLESS（TCP）节点测试。</p>
+
+        <h3>4. 路由器自带“上网保护/安全防护”误拦截</h3>
+        <p>部分品牌家用路由器开启了“恶意网址拦截”“游戏加速插件”或“DNS 防劫持保护”功能，可能会误伤代理订阅域名或劫持 53 端口。尝试在路由器管理后台暂时关闭此类安全插件后复测。</p>
+
+        <h3>5. 电脑针对“以太网/家用 Wi-Fi”残留了旧代理配置</h3>
+        <p>部分系统或公司软件会按网络配置独立保存代理或防火墙规则（例如把家庭 Wi-Fi 识别为“公用网络”从而拦截了 Clash 内核的入站端口）。检查 Windows 防火墙是否放行了客户端主程序，并在系统“代理设置”中确认没有残留旧端口或异常 PAC 脚本。</p>
+
+        <h3>6. 客户端需要切换系统代理与 TUN 模式</h3>
+        <p>某些家庭网络环境或特定桌面应用（如终端工具、部分桌面客户端）不遵循系统 HTTP 代理。尝试在 Clash Verge Rev 中开启 <strong>TUN 模式（虚拟网卡）</strong> 接管全局流量，观察是否立刻恢复正常。</p>
+
+        <h2 id="control">四、2 分钟多设备对照测试表（锁定故障位置）</h2>
+        <div class="data-table-container" style="margin:18px 0;">
+          <table class="data-table">
+            <thead>
+              <tr><th>测试组合</th><th>手机连家里 Wi-Fi</th><th>电脑连家里 Wi-Fi</th><th>故障定位结论</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>情况 A</strong></td><td>手机正常联网</td><td>电脑超时失败</td><td>宽带和路由器均正常，问题在这台电脑的网卡 DNS、防火墙或客户端设置</td></tr>
+              <tr><td><strong>情况 B</strong></td><td>手机同样超时</td><td>电脑同样超时</td><td>问题在路由器设置（DNS/IPv6/安全插件）或当地宽带运营商线路本身</td></tr>
+              <tr><td><strong>情况 C</strong></td><td>关闭路由器直连光猫后正常</td><td>直连光猫后正常</td><td>确定是家用路由器配置冲突或固件故障，重置或升级路由器即可</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="rollback">五、验证修复效果与安全回退原设置的方法</h2>
+        <p>每次只改动一个设置并验证，避免改乱网络配置：</p>
+        <ol>
+          <li>断开手机热点，重新连接家庭 Wi-Fi。</li>
+          <li>Windows 在命令提示符执行 <code>ipconfig /flushdns</code>（macOS 执行 <code>sudo dscacheutil -flushcache</code>）清理系统旧 DNS 缓存。</li>
+          <li>在客户端中对节点重新测速，确认至少 3 个以上主力节点返回正常延迟，并能正常打开海外网页与国内网页。</li>
+          <li><strong>如何安全恢复默认网络设置：</strong> 如果某项排查无效，请将网卡 IPv4 DNS 改回「自动获得 DNS 服务器地址」、重新勾选 IPv6，并在退出代理客户端前确保关闭了“系统代理”和“TUN 模式”，以免影响日常国内上网。</li>
+        </ol>
+
+        <h2 id="support">六、如果以上都无效，联系机场客服前应准备哪些信息？</h2>
+        <p>发工单时不要只写“家里宽带连不上”，把下面 5 条信息一次写清，客服通常能在第一轮回复中给出针对性入口或备用订阅：</p>
+        <ul>
+          <li>所在省份与宽带运营商（例如：广东移动家庭宽带 / 江苏电信）。</li>
+          <li>使用的客户端名称与具体版本号（例如：Clash Verge Rev v2.x）。</li>
+          <li>已确认的现象：手机热点（注明运营商）下正常，家庭宽带下全部超时还是仅部分节点超时。</li>
+          <li>已尝试过的动作：是否已改过 223.5.5.5 DNS、是否已关闭 IPv6、是否能正常更新订阅。</li>
+          <li>客户端日志中的关键报错行（注意打码隐藏你的订阅密钥与个人账号信息）。</li>
+        </ul>
+        <p><strong>为什么提前把这五项整理清楚能大幅缩短排查时间？</strong>因为国内宽带环境按省份和运营商高度割裂——例如同样是移动宽带，南方某省可能仅对特定 UDP 端口限流，而北方某省可能屏蔽了默认订阅域名但节点本身完全畅通；如果只发一句“连不上”，客服只能按通用模板让你重启软件或换节点，来回沟通半天。而当你明确告知“手机联通 5G 热点正常、家里江苏移动宽带改过 223.5.5.5 且已关 IPv6 后仍全部超时”，运维人员就能立刻判断是否为特定国内中转入口在该省被路由拦截，并直接为你指引切换到备用入口节点、TCP 伪装端口或备用订阅地址。</p>
+        <p><strong>日常预防建议（减少未来再次突然断连）：</strong>首先，在家庭路由器里长期保留一组稳定可靠的国内公共 DNS（如 <code>223.5.5.5</code> 与 <code>119.29.29.29</code>），避免光猫自动下发的省内小节点 DNS 抽风；其次，养成在客户端中同时保留「TCP 专线节点」与「UDP 节点」两类备选的习惯，遇到某地运营商临时对 UDP 限流时一键切换即可恢复；最后，对于远程办公或外贸从业者，手机里提前存好第二家不同入口架构的按量备用订阅，就能在家庭宽带突发性路由波动时做到零焦虑兜底。</p>
+
+        <h2 id="faq">七、常见问题 FAQ（8 问）</h2>
+        <ul>
+          <li><strong>Q1：家里只有某一台电脑连不上，手机连同一 Wi-Fi 却正常，是什么原因？</strong> 说明路由器与宽带本身正常，问题在这台电脑的网卡代理设置、防火墙或旧客户端残余上，请参考 <a href="../docs/troubleshooting/node-timeout-fix.html">《节点全部超时 5 步排查》</a>。</li>
+          <li><strong>Q2：宽带里完全打不开机场官网，怎么更新订阅？</strong> 保持用手机 5G 热点短暂更新订阅后，再切回家庭 Wi-Fi 使用即可；也可向服务商确认最新备用订阅域名。</li>
+          <li><strong>Q3：重启光猫真的有用吗？</strong> 有用。很多家庭宽带采用动态拨号分配公网或内网 IP，断电重启光猫 30 秒后重新拨号，会刷新本地路由表与部分临时限流状态。</li>
+          <li><strong>Q4：改了路由器 DNS 会影响家里看国内电视或打国服游戏吗？</strong> 使用阿里云 <code>223.5.5.5</code> 与腾讯云 <code>119.29.29.29</code> 这类国内大型公共 DNS，不仅不会拖慢国内应用，往往还比部分地方小宽带的默认 DNS 更稳定。</li>
+          <li><strong>Q5：为什么公司 Wi-Fi 或校园网也连不上，但手机热点可以？</strong> 企业网和校园网常部署硬件防火墙或仅放行 80/443 端口，非标准端口节点会被直接阻断，需尝试走 443 端口的 TLS 伪装节点。</li>
+          <li><strong>Q6：更新订阅后节点变正常了，隔几天家里宽带又连不上怎么回事？</strong> 机场中转入口 IP 可能因维护发生轮换，宽带旧 DNS 缓存了过期 IP，养成定期点一次“更新订阅”的习惯即可。</li>
+          <li><strong>Q7：如果确认是当地宽带封堵了某家机场的全部入口怎么办？</strong> 这类情况多见于单入口廉价机场，建议准备一条具备多省 BGP 入口与专线架构的备用机场（如 <a href="../reviews/kuaili-review.html">快狸</a>、<a href="../reviews/jilian-review.html">极连云</a> 或 <a href="../reviews/guangnian-review.html">光年梯</a>）。</li>
+          <li><strong>Q8：家庭宽带连上了但速度比手机热点慢很多，是同一个问题吗？</strong> 不完全相同，如果能连上只是速度慢，请结合 <a href="low-ping-slow-speed-explained.html">《节点延迟低但速度慢解析》</a> 重点排查 Wi-Fi 频段与晚高峰节点拥挤。</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+  <footer class="tz-footer">
+    <div class="container">
+      <div class="tz-footer-grid">
+        <div>
+          <a href="../index.html" class="tz-brand" style="margin-bottom:12px;">
+            <span class="tz-brand-mark" aria-hidden="true">◈</span>
+            <span>梯子指南</span>
+          </a>
+          <p style="font-size:0.86rem; line-height:1.75; color:var(--text-muted); margin-top:10px;">
+            梯子指南（tizizhan.org）整理主流机场套餐资料、线路架构对比、全平台客户端配置教程与常见网络排错指南，帮助读者理性对比并选择适合自己的网络服务。
+          </p>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">核心栏目</div>
+          <ul class="tz-footer-links">
+            <li><a href="../topics/index.html">梯子推荐与选购指南</a></li>
+            <li><a href="../reviews/index.html">机场深度评测</a></li>
+            <li><a href="../coupons/index.html">套餐与优惠码</a></li>
+            <li><a href="../ai-tools/index.html">AI 工具导航</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">教程与知识</div>
+          <ul class="tz-footer-links">
+            <li><a href="../kb/index.html">客户端配置知识库</a></li>
+            <li><a href="../posts/index.html">线路与协议对比文章</a></li>
+            <li><a href="../docs/index.html">故障排查手册</a></li>
+            <li><a href="../faq/index.html">常见问题 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">站点信息</div>
+          <ul class="tz-footer-links">
+            <li><a href="../about/index.html">关于梯子指南</a></li>
+            <li><a href="../privacy/index.html">隐私与免责条款</a></li>
+            <li><a href="../links/index.html">友情链接</a></li>
+            <li><a href="../sitemap.html">全站导航地图</a></li>
+            <li><a href="../feed.xml">RSS 订阅</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tz-footer-bottom">
+        <div>© 2026 梯子指南 (tizizhan.org). 内容仅供网络技术学习与合规跨境办公参考。</div>
+        <div><a href="../about/index.html#affiliate" style="color:var(--accent-emerald);">推广关系披露与更新说明 →</a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

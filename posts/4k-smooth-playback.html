@@ -27,20 +27,88 @@
 <body>
 
   <!-- Sticky Header -->
-  <header class="sticky-header">
-    <div class="container header-row">
-      <a href="../index.html" class="site-brand"><span class="brand-glyph">◈</span><span>梯子指南</span></a>
-      <nav class="site-nav">
-        <a href="../index.html#recommended" class="nav-link">推荐机场</a>
-        <a href="../kb/index.html" class="nav-link">知识库</a>
-        <a href="index.html" class="nav-link active">科普文章</a>
-        <a href="../faq/index.html" class="nav-link">机场 FAQ</a>
-        <a href="../coupons/index.html" class="nav-link">机场优惠券</a>
-        <a href="../about/index.html" class="nav-link">关于我们</a>
+    <header class="tz-header" data-root="../">
+    <div class="container tz-header-inner">
+      <a href="../index.html" class="tz-brand">
+        <span class="tz-brand-mark" aria-hidden="true">◈</span>
+        <span>梯子指南</span>
+      </a>
+
+      <nav class="tz-nav" aria-label="主导航">
+        <a href="../index.html" class="tz-nav-link">首页</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            梯子推荐 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="../topics/index.html" class="tz-dropdown-item" role="menuitem">梯子推荐与选购指南<span>按使用需求快速定位方案</span></a>
+            <a href="../topics/airport-recommendation.html" class="tz-dropdown-item" role="menuitem">稳定机场推荐总览<span>专线梯队与运营商适配</span></a>
+            <a href="../topics/streaming-ai-unlock.html" class="tz-dropdown-item" role="menuitem">AI 工具与海外影音网络<span>ChatGPT、Claude 与流媒体</span></a>
+            <a href="../topics/cheap-backup-nodes.html" class="tz-dropdown-item" role="menuitem">低价套餐与备用网络<span>月付入门与不限时按量</span></a>
+          </div>
+        </div>
+
+        <a href="../reviews/index.html" class="tz-nav-link">机场评测</a>
+        <a href="../coupons/index.html" class="tz-nav-link">套餐与优惠</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            教程与知识 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="../kb/index.html" class="tz-dropdown-item" role="menuitem">客户端教程与知识库<span>Win / Mac / iOS / Android / 软路由</span></a>
+            <a href="../posts/index.html" class="tz-dropdown-item" role="menuitem">网络知识与协议对比<span>IPLC / IEPL / Hysteria2 科普</span></a>
+            <a href="../docs/index.html" class="tz-dropdown-item" role="menuitem">文档与故障排查<span>超时、DNS 污染与配置手册</span></a>
+            <a href="../ai-tools/index.html" class="tz-dropdown-item" role="menuitem">AI 工具导航<span>常用海外效率工具直达</span></a>
+          </div>
+        </div>
+
+        <a href="../faq/index.html" class="tz-nav-link">常见问题</a>
       </nav>
-      <div class="header-status-box"><span class="patina-dot"></span><span>深度技术白皮书</span></div>
+
+      <div class="tz-header-actions">
+        <button type="button" class="tz-search-trigger" id="tzSearchBtn" aria-label="站内搜索">
+          <span aria-hidden="true">⌕</span>
+          <span class="tz-search-label">搜索站内内容</span>
+        </button>
+        <button type="button" class="tz-mobile-toggle" id="tzMobileToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="tzMobileDrawer">
+          ☰
+        </button>
+      </div>
     </div>
   </header>
+
+  <div class="tz-drawer-backdrop" id="tzDrawerBackdrop"></div>
+  <aside class="tz-drawer" id="tzMobileDrawer" aria-label="移动端导航菜单">
+    <div class="tz-drawer-header">
+      <a href="../index.html" class="tz-brand"><span class="tz-brand-mark">◈</span><span>梯子指南</span></a>
+      <button type="button" class="tz-drawer-close" id="tzDrawerClose" aria-label="关闭菜单">✕</button>
+    </div>
+    <a href="../index.html" class="tz-drawer-link">首页</a>
+    <a href="../topics/index.html" class="tz-drawer-link">梯子推荐与选购指南</a>
+    <a href="../reviews/index.html" class="tz-drawer-link">机场评测列表</a>
+    <a href="../coupons/index.html" class="tz-drawer-link">套餐与优惠码</a>
+    <div class="tz-drawer-group-title">教程与科普</div>
+    <a href="../kb/index.html" class="tz-drawer-link">客户端教程与知识库</a>
+    <a href="../posts/index.html" class="tz-drawer-link">线路与协议科普文章</a>
+    <a href="../docs/index.html" class="tz-drawer-link">文档与故障排查</a>
+    <a href="../ai-tools/index.html" class="tz-drawer-link">AI 工具导航</a>
+    <div class="tz-drawer-group-title">帮助与站点</div>
+    <a href="../faq/index.html" class="tz-drawer-link">常见问题 FAQ</a>
+    <a href="../about/index.html" class="tz-drawer-link">关于梯子指南</a>
+  </aside>
+
+  <div class="tz-search-modal" id="tzSearchModal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="tz-search-dialog">
+      <div class="tz-search-input-wrap">
+        <span aria-hidden="true" style="color:var(--accent-emerald);">⌕</span>
+        <input type="search" id="tzSearchInput" placeholder="输入关键词：如 快狸、极连云、Clash、软路由、优惠码..." autocomplete="off">
+        <button type="button" class="tz-drawer-close" id="tzSearchClose" aria-label="关闭搜索">✕</button>
+      </div>
+      <div class="tz-search-results" id="tzSearchResults"></div>
+    </div>
+  </div>
 
   <div class="container">
     <div class="article-two-cols">
@@ -142,10 +210,55 @@
     </div>
   </div>
 
-  <footer class="site-footer">
-    <div class="container footer-bottom-bar">
-      <div>© 2026 梯子指南. 4K 流媒体与物理网络架构专栏.</div>
-      <a href="../index.html#recommended" style="color:var(--accent-verdigris);">精选稳定专线推荐 →</a>
+    <footer class="tz-footer">
+    <div class="container">
+      <div class="tz-footer-grid">
+        <div>
+          <a href="../index.html" class="tz-brand" style="margin-bottom:12px;">
+            <span class="tz-brand-mark" aria-hidden="true">◈</span>
+            <span>梯子指南</span>
+          </a>
+          <p style="font-size:0.86rem; line-height:1.75; color:var(--text-muted); margin-top:10px;">
+            梯子指南（tizizhan.org）整理主流机场套餐资料、线路架构对比、全平台客户端配置教程与常见网络排错指南，帮助读者理性对比并选择适合自己的网络服务。
+          </p>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">核心栏目</div>
+          <ul class="tz-footer-links">
+            <li><a href="../topics/index.html">梯子推荐与选购指南</a></li>
+            <li><a href="../reviews/index.html">机场深度评测</a></li>
+            <li><a href="../coupons/index.html">套餐与优惠码</a></li>
+            <li><a href="../ai-tools/index.html">AI 工具导航</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">教程与知识</div>
+          <ul class="tz-footer-links">
+            <li><a href="../kb/index.html">客户端配置知识库</a></li>
+            <li><a href="../posts/index.html">线路与协议对比文章</a></li>
+            <li><a href="../docs/index.html">故障排查手册</a></li>
+            <li><a href="../faq/index.html">常见问题 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">站点信息</div>
+          <ul class="tz-footer-links">
+            <li><a href="../about/index.html">关于梯子指南</a></li>
+            <li><a href="../privacy/index.html">隐私与免责条款</a></li>
+            <li><a href="../links/index.html">友情链接</a></li>
+            <li><a href="../sitemap.html">全站导航地图</a></li>
+            <li><a href="../feed.xml">RSS 订阅</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tz-footer-bottom">
+        <div>© 2026 梯子指南 (tizizhan.org). 内容仅供网络技术学习与合规跨境办公参考。</div>
+        <div><a href="../about/index.html#affiliate" style="color:var(--accent-emerald);">推广关系披露与更新说明 →</a></div>
+      </div>
     </div>
   </footer>
 

@@ -3,220 +3,287 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>知识库与全平台客户端配置指南 (/kb/) | 梯子指南</title>
-  <meta name="description" content="梯子指南翻墙知识库教程汇集：全面涵盖Windows加速器、Android安卓翻墙、iOS小火箭、Mac苹果电脑及订阅地址解析、Clash节点管理、V2RayNG全套图文实操与避坑指南。手把手教你正确配置规则分流、规避网络隐私泄露风险并彻底排查解决各类节点超时、DNS污染与更新失败难题，助你轻松掌握科学上网技巧。">
+  <title>客户端教程与网络知识库：新手入门、套餐流量、线路原理与故障排查 | 梯子指南</title>
+  <meta name="description" content="梯子指南全平台知识库按新手入门、客户端使用、节点与线路、套餐与流量、AI与海外影音、故障排查六大分类系统整理，提供清晰的阅读顺序与实用排错指南，帮助读者从零掌握科学上网工具配置。">
   <link rel="canonical" href="https://tizizhan.org/kb/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="alternate" type="application/rss+xml" title="梯子指南 RSS" href="https://tizizhan.org/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="梯子指南">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="知识库与全平台客户端配置指南 (/kb/) | 梯子指南">
-  <meta property="og:description" content="梯子指南翻墙知识库教程汇集：全面涵盖Windows加速器、Android安卓翻墙、iOS小火箭、Mac苹果电脑及订阅地址解析、Clash节点管理、V2RayNG全套图文实操与避坑指南。手把手教你正确配置规则分流、规避网络隐私泄露风险并彻底排查解决各类节点超时、DNS污染与更新失败难题，助你轻松掌握科学上网技巧。">
+  <meta property="og:title" content="客户端教程与网络知识库 | 梯子指南">
+  <meta property="og:description" content="按新手入门、客户端使用、节点与线路、套餐与流量、AI与海外影音、故障排查六大分类整理全站实用教程。">
   <meta property="og:url" content="https://tizizhan.org/kb/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="知识库与全平台客户端配置指南 (/kb/) | 梯子指南">
-  <meta name="twitter:description" content="梯子指南翻墙知识库教程汇集：全面涵盖Windows加速器、Android安卓翻墙、iOS小火箭、Mac苹果电脑及订阅地址解析、Clash节点管理、V2RayNG全套图文实操与避坑指南。手把手教你正确配置规则分流、规避网络隐私泄露风险并彻底排查解决各类节点超时、DNS污染与更新失败难题，助你轻松掌握科学上网技巧。">  <link rel="alternate" type="application/rss+xml" title="梯子指南 RSS" href="https://tizizhan.org/feed.xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizizhan.org/"},{"@type":"ListItem","position":2,"name":"知识库","item":"https://tizizhan.org/kb/"}]},{"@type":"CollectionPage","name":"知识库与全平台客户端配置指南 (/kb/) | 梯子指南","description":"梯子指南翻墙知识库教程汇集：全面涵盖Windows加速器、Android安卓翻墙、iOS小火箭、Mac苹果电脑及订阅地址解析、Clash节点管理、V2RayNG全套图文实操与避坑指南。手把手教你正确配置规则分流、规避网络隐私泄露风险并彻底排查解决各类节点超时、DNS污染与更新失败难题，助你轻松掌握科学上网技巧。","url":"https://tizizhan.org/kb/","inLanguage":"zh-CN"}]}
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://tizizhan.org/"},
+          {"@type": "ListItem", "position": 2, "name": "知识库", "item": "https://tizizhan.org/kb/"}
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "name": "客户端教程与网络知识库",
+        "url": "https://tizizhan.org/kb/",
+        "inLanguage": "zh-CN"
+      }
+    ]
+  }
   </script>
 </head>
 <body>
+  <header class="tz-header" data-root="../">
+    <div class="container tz-header-inner">
+      <a href="../index.html" class="tz-brand">
+        <span class="tz-brand-mark" aria-hidden="true">◈</span>
+        <span>梯子指南</span>
+      </a>
 
-  <!-- Sticky Header -->
-  <header class="sticky-header">
-    <div class="container header-row">
-      <a href="../index.html" class="site-brand"><span class="brand-glyph">◈</span><span>梯子指南</span></a>
-      <nav class="site-nav">
-        <a href="../index.html#recommended" class="nav-link">推荐机场</a>
-        <a href="../ai-tools/index.html" class="nav-link">AI 软件</a>
-        <a href="index.html" class="nav-link active">知识库</a>
-        <a href="../posts/index.html" class="nav-link">科普文章</a>
-        <a href="../faq/index.html" class="nav-link">机场 FAQ</a>
-        <a href="../coupons/index.html" class="nav-link">机场优惠券</a>
-        <a href="../links/index.html" class="nav-link">友情链接</a>
-        <a href="../about/index.html" class="nav-link">关于我们</a>
+      <nav class="tz-nav" aria-label="主导航">
+        <a href="../index.html" class="tz-nav-link">首页</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            梯子推荐 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="../topics/index.html" class="tz-dropdown-item" role="menuitem">梯子推荐与选购指南<span>按使用需求快速定位方案</span></a>
+            <a href="../topics/airport-recommendation.html" class="tz-dropdown-item" role="menuitem">稳定机场推荐总览<span>专线梯队与运营商适配</span></a>
+            <a href="../topics/streaming-ai-unlock.html" class="tz-dropdown-item" role="menuitem">AI 工具与海外影音网络<span>ChatGPT、Claude 与流媒体</span></a>
+            <a href="../topics/cheap-backup-nodes.html" class="tz-dropdown-item" role="menuitem">低价套餐与备用网络<span>月付入门与不限时按量</span></a>
+          </div>
+        </div>
+
+        <a href="../reviews/index.html" class="tz-nav-link active">机场评测</a>
+        <a href="../coupons/index.html" class="tz-nav-link">套餐与优惠</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            教程与知识 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="../kb/index.html" class="tz-dropdown-item" role="menuitem">客户端教程与知识库<span>Win / Mac / iOS / Android / 软路由</span></a>
+            <a href="../posts/index.html" class="tz-dropdown-item" role="menuitem">网络知识与协议对比<span>IPLC / IEPL / Hysteria2 科普</span></a>
+            <a href="../docs/index.html" class="tz-dropdown-item" role="menuitem">文档与故障排查<span>超时、DNS 污染与配置手册</span></a>
+            <a href="../ai-tools/index.html" class="tz-dropdown-item" role="menuitem">AI 工具导航<span>常用海外效率工具直达</span></a>
+          </div>
+        </div>
+
+        <a href="../faq/index.html" class="tz-nav-link">常见问题</a>
       </nav>
-      <div class="header-status-box"><span class="patina-dot"></span><span>文档库实时校验</span></div>
+
+      <div class="tz-header-actions">
+        <button type="button" class="tz-search-trigger" id="tzSearchBtn" aria-label="站内搜索">
+          <span aria-hidden="true">⌕</span>
+          <span class="tz-search-label">搜索站内内容</span>
+        </button>
+        <button type="button" class="tz-mobile-toggle" id="tzMobileToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="tzMobileDrawer">
+          ☰
+        </button>
+      </div>
     </div>
   </header>
 
+  <div class="tz-drawer-backdrop" id="tzDrawerBackdrop"></div>
+  <aside class="tz-drawer" id="tzMobileDrawer" aria-label="移动端导航菜单">
+    <div class="tz-drawer-header">
+      <a href="../index.html" class="tz-brand"><span class="tz-brand-mark">◈</span><span>梯子指南</span></a>
+      <button type="button" class="tz-drawer-close" id="tzDrawerClose" aria-label="关闭菜单">✕</button>
+    </div>
+    <a href="../index.html" class="tz-drawer-link">首页</a>
+    <a href="../topics/index.html" class="tz-drawer-link">梯子推荐与选购指南</a>
+    <a href="../reviews/index.html" class="tz-drawer-link">机场评测列表</a>
+    <a href="../coupons/index.html" class="tz-drawer-link">套餐与优惠码</a>
+    <div class="tz-drawer-group-title">教程与科普</div>
+    <a href="../kb/index.html" class="tz-drawer-link">客户端教程与知识库</a>
+    <a href="../posts/index.html" class="tz-drawer-link">线路与协议科普文章</a>
+    <a href="../docs/index.html" class="tz-drawer-link">文档与故障排查</a>
+    <a href="../ai-tools/index.html" class="tz-drawer-link">AI 工具导航</a>
+    <div class="tz-drawer-group-title">帮助与站点</div>
+    <a href="../faq/index.html" class="tz-drawer-link">常见问题 FAQ</a>
+    <a href="../about/index.html" class="tz-drawer-link">关于梯子指南</a>
+  </aside>
+
+  <div class="tz-search-modal" id="tzSearchModal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="tz-search-dialog">
+      <div class="tz-search-input-wrap">
+        <span aria-hidden="true" style="color:var(--accent-emerald);">⌕</span>
+        <input type="search" id="tzSearchInput" placeholder="输入关键词：如 快狸、极连云、Clash、软路由、优惠码..." autocomplete="off">
+        <button type="button" class="tz-drawer-close" id="tzSearchClose" aria-label="关闭搜索">✕</button>
+      </div>
+      <div class="tz-search-results" id="tzSearchResults"></div>
+    </div>
+  </div>
+
   <main class="site-section">
-    <div class="container">
-      
-      <div class="section-title-wrap">
-        <div>
-          <h1 class="section-title" style="font-size:1.8rem;">客户端全套配置与工程调优知识库</h1>
-          <p class="section-subtext">按操作系统与核心关键词分类索引 · 每篇均含详细配置图文与排错清单</p>
-        </div>
+    <div class="container" style="max-width:1120px; padding:36px 24px 64px;">
+      <div class="breadcrumbs">
+        <a href="../index.html">首页</a> <span>/</span> <span>知识库</span>
       </div>
+      <h1 class="article-title">客户端教程与网络知识库</h1>
+      <p class="section-desc" style="max-width:820px; margin-bottom:28px;">
+        按实际使用顺序划分为 <strong>新手入门、客户端使用、节点与线路、套餐与流量、AI 与海外影音、故障排查</strong> 六个清晰分类。如果你是第一次使用，建议从「01 新手入门」开始按顺序阅读。
+      </p>
 
-      <!-- Categories Matrix -->
-      <div style="display: flex; flex-direction: column; gap: 40px; margin-top: 28px;">
-        
-        <!-- Category: Windows & Desktop -->
-        <div>
-          <h2 style="font-family:var(--font-serif); font-size:1.2rem; color:var(--accent-verdigris); margin-bottom:14px; border-bottom:1px solid var(--border-patina); padding-bottom:6px;">
-            💻 Windows & 桌面操作系统教程
-          </h2>
-          <div style="display:flex; flex-direction:column; gap:10px;">
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="windows-accelerator.html" class="item-archive-title"><strong>Windows加速器配置教程：Clash Verge Rev 内存占用优化与 TUN 虚拟网卡实战</strong></a>
-              </div>
-              <span class="item-archive-tag">#Windows加速器</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="mac-clash.html" class="item-archive-title"><strong>Mac机场客户端选择：Clash Verge / Mihomo Party 规则分流与 DNS 泄露解决</strong></a>
-              </div>
-              <span class="item-archive-tag">#Mac机场</span>
-            </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:22px;">
+        <!-- 01 新手入门 -->
+        <section style="background:var(--bg-surface); border:1px solid var(--border-patina); border-radius:16px; padding:22px;">
+          <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--accent-emerald); margin-bottom:6px;">01 · 新手入门</div>
+          <h2 style="font-size:1.2rem; margin:0 0 8px 0;">从零了解机场、订阅与安全边界</h2>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:14px;">阅读顺序：先弄清机场与 VPN 区别、订阅地址概念，再做第一次小额月付尝试。</p>
+          <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:9px; font-size:0.9rem;">
+            <li>• <a href="first-time-airport-guide.html" style="color:var(--text-primary); font-weight:600;">第一次购买机场怎么选？从套餐价格到客户端完整指南</a></li>
+            <li>• <a href="airport-vs-vpn.html" style="color:var(--text-secondary);">机场和传统 VPN 有什么区别？协议与隐私责任解析</a></li>
+            <li>• <a href="subscription-address-guide.html" style="color:var(--text-secondary);">订阅地址是什么？格式解析与安全防投毒指南</a></li>
+            <li>• <a href="free-nodes-security.html" style="color:var(--text-secondary);">免费节点靠谱吗？安全性与稳定性自检清单</a></li>
+            <li>• <a href="airport-audit-privacy.html" style="color:var(--text-secondary);">机场审计与日志原理：理解真实隐私边界</a></li>
+          </ul>
+          <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border-patina); font-size:0.84rem;">
+            关联评测：<a href="../reviews/kuaili-review.html" style="color:var(--accent-emerald);">快狸月狸/小狸入门套餐 →</a>
           </div>
-        </div>
+        </section>
 
-        <!-- Category: Mobile iOS & Android -->
-        <div>
-          <h2 style="font-family:var(--font-serif); font-size:1.2rem; color:var(--accent-verdigris); margin-bottom:14px; border-bottom:1px solid var(--border-patina); padding-bottom:6px;">
-            📱 iOS & Android 移动端配置指南
-          </h2>
-          <div style="display:flex; flex-direction:column; gap:10px;">
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="ios-shadowrocket.html" class="item-archive-title"><strong>iOS小火箭 (Shadowrocket) 零基础图文教程：正版下载、一键订阅与 ChatGPT 分流</strong></a>
-              </div>
-              <span class="item-archive-tag">#iOS小火箭</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="android-clash.html" class="item-archive-title"><strong>安卓翻墙必备工具：Clash Meta for Android 与分流配置避坑全书</strong></a>
-              </div>
-              <span class="item-archive-tag">#安卓翻墙</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="v2rayng-tutorial.html" class="item-archive-title"><strong>V2RayNG 零基础配置全解：VLESS / Trojan 协议手动添加与订阅更新报错排查</strong></a>
-              </div>
-              <span class="item-archive-tag">#V2RayNG</span>
-            </div>
+        <!-- 02 客户端使用 -->
+        <section style="background:var(--bg-surface); border:1px solid var(--border-patina); border-radius:16px; padding:22px;">
+          <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--accent-emerald); margin-bottom:6px;">02 · 客户端使用</div>
+          <h2 style="font-size:1.2rem; margin:0 0 8px 0;">全平台安装导入与家庭软路由</h2>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:14px;">按你的主力设备选择对应客户端教程，支持规则分流、TUN 接管与全家共享。</p>
+          <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:9px; font-size:0.9rem;">
+            <li>• <a href="windows-accelerator.html" style="color:var(--text-primary);">Windows 客户端：Clash Verge Rev 与 TUN 虚拟网卡配置</a></li>
+            <li>• <a href="mac-clash.html" style="color:var(--text-secondary);">macOS 客户端：Clash Verge 与 Mihomo Party 配置指南</a></li>
+            <li>• <a href="ios-shadowrocket.html" style="color:var(--text-secondary);">iPhone 小火箭 (Shadowrocket) 下载与一键订阅教程</a></li>
+            <li>• <a href="android-clash.html" style="color:var(--text-secondary);">Android 客户端：Clash Meta 分流与节点导入</a></li>
+            <li>• <a href="v2rayng-tutorial.html" style="color:var(--text-secondary);">Android 轻量工具：V2RayNG 基础配置全解</a></li>
+            <li>• <a href="router-openwrt-proxy-guide.html" style="color:var(--text-secondary);">家庭网关：软路由与 OpenWrt 透明代理旁路由指南</a></li>
+          </ul>
+          <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border-patina); font-size:0.84rem;">
+            横向对比：<a href="../posts/clash-verge-vs-singbox-vs-surge.html" style="color:var(--accent-emerald);">四大客户端横向对比 →</a>
           </div>
-        </div>
+        </section>
 
-        <!-- Category: Node Principles & Security (新增核心专题) -->
-        <div>
-          <h2 style="font-family:var(--font-serif); font-size:1.2rem; color:var(--accent-verdigris); margin-bottom:14px; border-bottom:1px solid var(--border-patina); padding-bottom:6px;">
-            🛡️ 节点原理、隐私边界与网络拥塞深度剖析
-          </h2>
-          <div style="display:flex; flex-direction:column; gap:10px;">
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="airport-audit-privacy.html" class="item-archive-title"><strong>机场审计与日志是什么？“无审计机场”的隐私边界与安全核验</strong></a>
-              </div>
-              <span class="item-archive-tag">#隐私审计</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-12</span>
-                <a href="chatgpt-claude-ip-risk-control.html" class="item-archive-title"><strong>ChatGPT 与 Claude 封号降智与 IP 风控全解：纯净住宅 IP、家宽双 ISP 与防风控配置指南</strong></a>
-              </div>
-              <span class="item-archive-tag">#AI防风控 #住宅IP</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-12</span>
-                <a href="router-openwrt-proxy-guide.html" class="item-archive-title"><strong>软路由与 OpenWrt 透明代理实战指南：旁路由拓扑、OpenClash/HomeProxy 配置与全家设备无感科学上网</strong></a>
-              </div>
-              <span class="item-archive-tag">#软路由 #OpenWrt</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-11</span>
-                <a href="dns-leak-protection.html" class="item-archive-title"><strong>DNS 泄漏与污染终极防御指南：DoH/DoT 加密配置与 Fake-IP/TUN 模式网络安全工程</strong></a>
-              </div>
-              <span class="item-archive-tag">#DNS防泄漏</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="airport-vs-vpn.html" class="item-archive-title"><strong>机场和 VPN 有什么区别？协议、客户端与隐私责任一次讲清</strong></a>
-              </div>
-              <span class="item-archive-tag">#协议对比</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="peak-hours-congestion.html" class="item-archive-title"><strong>晚高峰科学上网节点为什么变慢？拥塞、丢包与复测方法</strong></a>
-              </div>
-              <span class="item-archive-tag">#晚高峰测速</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="free-nodes-security.html" class="item-archive-title"><strong>免费节点靠谱吗？免费科学上网节点的安全性与稳定性全面检查</strong></a>
-              </div>
-              <span class="item-archive-tag">#免费节点风险</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="node-selection-framework.html" class="item-archive-title"><strong>2026 高速机场节点怎么选？协议、专线与科学上网节点全景总览</strong></a>
-              </div>
-              <span class="item-archive-tag">#节点架构总览</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="hk-nodes-guide.html" class="item-archive-title"><strong>香港机场节点怎么选？低延迟、入口拥塞与出口用途深度拆解</strong></a>
-              </div>
-              <span class="item-archive-tag">#香港专线</span>
-            </div>
+        <!-- 03 节点与线路 -->
+        <section style="background:var(--bg-surface); border:1px solid var(--border-patina); border-radius:16px; padding:22px;">
+          <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--accent-emerald); margin-bottom:6px;">03 · 节点与线路</div>
+          <h2 style="font-size:1.2rem; margin:0 0 8px 0;">理解延迟、吞吐量与策略组切换</h2>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:14px;">搞懂为什么“低延迟却慢”、怎么选香港/日/新/美节点，以及配置自动容灾。</p>
+          <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:9px; font-size:0.9rem;">
+            <li>• <a href="low-ping-slow-speed-explained.html" style="color:var(--text-primary); font-weight:600;">为什么机场节点延迟很低，实际下载速度却很慢？</a></li>
+            <li>• <a href="node-selection-framework.html" style="color:var(--text-secondary);">机场节点五层评估框架：入口、跨境、出口与复测</a></li>
+            <li>• <a href="hk-nodes-guide.html" style="color:var(--text-secondary);">香港节点怎么选？低延迟与晚高峰拥塞判断</a></li>
+            <li>• <a href="clash-nodes-management.html" style="color:var(--text-secondary);">Clash 策略组进阶：url-test 与 fallback 自动容灾</a></li>
+          </ul>
+          <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border-patina); font-size:0.84rem;">
+            线路科普：<a href="../posts/iplc-vs-iepl-vs-bgp-transit.html" style="color:var(--accent-emerald);">IPLC vs IEPL vs BGP 中转对比 →</a>
           </div>
-        </div>
+        </section>
 
-        <!-- Category: Subscriptions & Nodes -->
-        <div>
-          <h2 style="font-family:var(--font-serif); font-size:1.2rem; color:var(--accent-verdigris); margin-bottom:14px; border-bottom:1px solid var(--border-patina); padding-bottom:6px;">
-            🔗 订阅链接与策略组编排
-          </h2>
-          <div style="display:flex; flex-direction:column; gap:10px;">
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="subscription-address-guide.html" class="item-archive-title"><strong>订阅地址完全指南：订阅转换原理、防投毒安全审计与节点更新失败排错</strong></a>
-              </div>
-              <span class="item-archive-tag">#订阅地址</span>
-            </div>
-            <div class="item-archive-row">
-              <div class="item-archive-left">
-                <span class="item-archive-date">2026-10</span>
-                <a href="clash-nodes-management.html" class="item-archive-title"><strong>Clash 节点筛选与策略组进阶：自动测速故障切换与住宅原生节点绑定工程</strong></a>
-              </div>
-              <span class="item-archive-tag">#Clash策略组</span>
-            </div>
+        <!-- 04 套餐与流量 -->
+        <section style="background:var(--bg-surface); border:1px solid var(--border-patina); border-radius:16px; padding:22px;">
+          <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--accent-emerald); margin-bottom:6px;">04 · 套餐与流量</div>
+          <h2 style="font-size:1.2rem; margin:0 0 8px 0;">算清流量倍率、计费周期与长期成本</h2>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:14px;">买前算清 100GB/200GB 够用多久、0.5x/1x/2x 倍率怎么扣费以及月付年付差异。</p>
+          <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:9px; font-size:0.9rem;">
+            <li>• <a href="traffic-multiplier-explained.html" style="color:var(--text-primary); font-weight:600;">机场流量倍率是什么意思？0.5倍、1倍与2倍扣除说明</a></li>
+            <li>• <a href="../posts/monthly-yearly-onetime-comparison.html" style="color:var(--text-primary); font-weight:600;">机场月付、年付和一次性套餐有什么区别？费用对照</a></li>
+            <li>• <a href="../posts/traffic-usage-calculator-guide.html" style="color:var(--text-primary); font-weight:600;">每月 100GB、200GB、500GB 流量够用多久？场景估算</a></li>
+            <li>• <a href="../posts/2027-airport-buying-guide.html" style="color:var(--text-secondary);">2027 梯子推荐与机场选购前瞻：长期使用注意事项</a></li>
+          </ul>
+          <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border-patina); font-size:0.84rem;">
+            关联评测：<a href="../reviews/jilian-review.html" style="color:var(--accent-emerald);">极连云月付/不限时</a> · <a href="../reviews/guangnian-review.html" style="color:var(--accent-emerald);">光年梯年付 →</a>
           </div>
-        </div>
+        </section>
 
+        <!-- 05 AI 与海外影音 -->
+        <section style="background:var(--bg-surface); border:1px solid var(--border-patina); border-radius:16px; padding:22px;">
+          <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--accent-emerald); margin-bottom:6px;">05 · AI 与海外影音</div>
+          <h2 style="font-size:1.2rem; margin:0 0 8px 0;">防风控、DNS 安全与流媒体适配</h2>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:14px;">解决 ChatGPT 降智、Claude 地区受限、Netflix 锁区与 DNS 泄漏等高频问题。</p>
+          <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:9px; font-size:0.9rem;">
+            <li>• <a href="chatgpt-claude-ip-risk-control.html" style="color:var(--text-primary); font-weight:600;">ChatGPT 与 Claude 封号降智与 IP 风控全解</a></li>
+            <li>• <a href="dns-leak-protection.html" style="color:var(--text-secondary);">DNS 泄漏与污染防御：DoH/DoT 与 Fake-IP 配置</a></li>
+            <li>• <a href="../posts/netflix-disney-unlock.html" style="color:var(--text-secondary);">Netflix 与 Disney+ 观看指南：原生 IP 与广播 IP 辨析</a></li>
+            <li>• <a href="../posts/4k-smooth-playback.html" style="color:var(--text-secondary);">4K 视频卡顿原因与跨境网络拥塞解析</a></li>
+          </ul>
+          <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border-patina); font-size:0.84rem;">
+            专题汇总：<a href="../topics/streaming-ai-unlock.html" style="color:var(--accent-emerald);">AI 工具与海外影音专题 →</a>
+          </div>
+        </section>
+
+        <!-- 06 故障排查 -->
+        <section style="background:var(--bg-surface); border:1px solid var(--border-patina); border-radius:16px; padding:22px;">
+          <div style="font-family:var(--font-mono); font-size:0.76rem; color:var(--accent-emerald); margin-bottom:6px;">06 · 故障排查</div>
+          <h2 style="font-size:1.2rem; margin:0 0 8px 0;">连不上、宽带异常与晚高峰排错</h2>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:14px;">按现象快速定位：本地 Wi-Fi、系统时间、宽带拦截还是订阅本身问题。</p>
+          <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:9px; font-size:0.9rem;">
+            <li>• <a href="hotspot-works-broadband-fails.html" style="color:var(--text-primary); font-weight:600;">手机热点可以连接，家庭宽带却无法使用机场怎么办？</a></li>
+            <li>• <a href="../docs/troubleshooting/node-timeout-fix.html" style="color:var(--text-secondary);">节点全部超时、Ping 通但打不开网页 5 步排查</a></li>
+            <li>• <a href="peak-hours-congestion.html" style="color:var(--text-secondary);">晚高峰变慢怎么办？分段排查与复测方法</a></li>
+            <li>• <a href="../faq/index.html" style="color:var(--text-secondary);">机场选购与使用高频常见问题 FAQ</a></li>
+          </ul>
+          <div style="margin-top:14px; padding-top:12px; border-top:1px solid var(--border-patina); font-size:0.84rem;">
+            备用方案：<a href="../topics/cheap-backup-nodes.html" style="color:var(--accent-emerald);">低价套餐与不限时备用网络 →</a>
+          </div>
+        </section>
       </div>
-
     </div>
   </main>
 
-  <!-- Global Footer -->
-  <footer class="site-footer">
-    <div class="container footer-bottom-bar">
-      <div>© 2026 梯子指南. 知识库所有文章遵循中立客观工程原则撰写.</div>
-      <a href="../index.html#recommended" style="color:var(--accent-verdigris);">返回精选机场推荐 →</a>
+  <footer class="tz-footer">
+    <div class="container">
+      <div class="tz-footer-grid">
+        <div>
+          <a href="../index.html" class="tz-brand" style="margin-bottom:12px;">
+            <span class="tz-brand-mark" aria-hidden="true">◈</span>
+            <span>梯子指南</span>
+          </a>
+          <p style="font-size:0.86rem; line-height:1.75; color:var(--text-muted); margin-top:10px;">
+            梯子指南（tizizhan.org）整理主流机场套餐资料、线路架构对比、全平台客户端配置教程与常见网络排错指南，帮助读者理性对比并选择适合自己的网络服务。
+          </p>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">核心栏目</div>
+          <ul class="tz-footer-links">
+            <li><a href="../topics/index.html">梯子推荐与选购指南</a></li>
+            <li><a href="../reviews/index.html">机场深度评测</a></li>
+            <li><a href="../coupons/index.html">套餐与优惠码</a></li>
+            <li><a href="../ai-tools/index.html">AI 工具导航</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">教程与知识</div>
+          <ul class="tz-footer-links">
+            <li><a href="../kb/index.html">客户端配置知识库</a></li>
+            <li><a href="../posts/index.html">线路与协议对比文章</a></li>
+            <li><a href="../docs/index.html">故障排查手册</a></li>
+            <li><a href="../faq/index.html">常见问题 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">站点信息</div>
+          <ul class="tz-footer-links">
+            <li><a href="../about/index.html">关于梯子指南</a></li>
+            <li><a href="../privacy/index.html">隐私与免责条款</a></li>
+            <li><a href="../links/index.html">友情链接</a></li>
+            <li><a href="../sitemap.html">全站导航地图</a></li>
+            <li><a href="../feed.xml">RSS 订阅</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tz-footer-bottom">
+        <div>© 2026 梯子指南 (tizizhan.org). 内容仅供网络技术学习与合规跨境办公参考。</div>
+        <div><a href="../about/index.html#affiliate" style="color:var(--accent-emerald);">推广关系披露与更新说明 →</a></div>
+      </div>
     </div>
   </footer>
-
   <script src="../assets/js/main.js"></script>
 </body>
 </html>

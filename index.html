@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2026 稳定机场推荐与梯子指南：IPLC/IEPL专线实测、科学上网与AI流媒体加速 | 梯子指南</title>
-  <meta name="description" content="梯子指南专注2026稳定机场推荐与科学上网专线实测：基于三大运营商晚高峰丢包监测，严选IPLC/IEPL内网专线、便宜性价比与不限时备用节点，提供ChatGPT/Claude与Netflix原生IP解锁评测、全平台客户端教程及独家折上折优惠码，助你选到靠谱高速梯子。">
+  <title>2026梯子推荐与机场测评｜稳定机场排行榜及2027选购指南 - 梯子指南</title>
+  <meta name="description" content="梯子指南整理热门机场、梯子套餐、节点线路与客户端使用教程，通过品牌资料、价格对比及实际使用分析，帮助你了解IPLC与IEPL专线、不限时按量备用节点及ChatGPT、Netflix适用方案，理性选择适合自己的网络服务。">
   <link rel="canonical" href="https://tizizhan.org/">
   <link rel="alternate" type="application/rss+xml" title="梯子指南 RSS 订阅" href="https://tizizhan.org/feed.xml">
   <meta name="keywords" content="机场推荐, 稳定机场, 梯子推荐, 2026机场, 科学上网, IPLC专线, 翻墙机场, 便宜机场, Netflix解锁, ChatGPT专线">
@@ -25,7 +25,7 @@
         "@id": "https://tizizhan.org/#organization",
         "name": "梯子指南",
         "url": "https://tizizhan.org/",
-        "description": "独立第三方跨境网络加速与专线机场性能基准评测实验室。"
+        "description": "整理主流机场套餐资料、节点线路特点与全平台客户端配置教程的中文网络指南。"
       },
       {
         "@type": "FAQPage",
@@ -77,129 +77,193 @@
 <body>
 
   <!-- Sticky Header -->
-  <header class="sticky-header">
-    <div class="container header-row">
-      <a href="index.html" class="site-brand">
-        <span class="brand-glyph">◈</span>
+    <header class="tz-header" data-root="">
+    <div class="container tz-header-inner">
+      <a href="index.html" class="tz-brand">
+        <span class="tz-brand-mark" aria-hidden="true">◈</span>
         <span>梯子指南</span>
       </a>
 
-      <nav class="site-nav">
-        <a href="#recommended" class="nav-link active">推荐机场</a>
-        <a href="topics/index.html" class="nav-link">核心专题</a>
-        <a href="reviews/index.html" class="nav-link">深度评测</a>
-        <a href="kb/index.html" class="nav-link">知识库</a>
-        <a href="posts/index.html" class="nav-link">科普文章</a>
-        <a href="coupons/index.html" class="nav-link">优惠券</a>
-        <a href="faq/index.html" class="nav-link">FAQ</a>
-        <a href="links/index.html" class="nav-link">友链</a>
+      <nav class="tz-nav" aria-label="主导航">
+        <a href="index.html" class="tz-nav-link active">首页</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            梯子推荐 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="topics/index.html" class="tz-dropdown-item" role="menuitem">梯子推荐与选购指南<span>按使用需求快速定位方案</span></a>
+            <a href="topics/airport-recommendation.html" class="tz-dropdown-item" role="menuitem">稳定机场推荐总览<span>专线梯队与运营商适配</span></a>
+            <a href="topics/streaming-ai-unlock.html" class="tz-dropdown-item" role="menuitem">AI 工具与海外影音网络<span>ChatGPT、Claude 与流媒体</span></a>
+            <a href="topics/cheap-backup-nodes.html" class="tz-dropdown-item" role="menuitem">低价套餐与备用网络<span>月付入门与不限时按量</span></a>
+          </div>
+        </div>
+
+        <a href="reviews/index.html" class="tz-nav-link">机场评测</a>
+        <a href="coupons/index.html" class="tz-nav-link">套餐与优惠</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            教程与知识 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="kb/index.html" class="tz-dropdown-item" role="menuitem">客户端教程与知识库<span>Win / Mac / iOS / Android / 软路由</span></a>
+            <a href="posts/index.html" class="tz-dropdown-item" role="menuitem">网络知识与协议对比<span>IPLC / IEPL / Hysteria2 科普</span></a>
+            <a href="docs/index.html" class="tz-dropdown-item" role="menuitem">文档与故障排查<span>超时、DNS 污染与配置手册</span></a>
+            <a href="ai-tools/index.html" class="tz-dropdown-item" role="menuitem">AI 工具导航<span>常用海外效率工具直达</span></a>
+          </div>
+        </div>
+
+        <a href="faq/index.html" class="tz-nav-link">常见问题</a>
       </nav>
 
-      <div class="header-status-box">
-        <span class="patina-dot"></span>
-        <span>节点全域在线</span>
+      <div class="tz-header-actions">
+        <button type="button" class="tz-search-trigger" id="tzSearchBtn" aria-label="站内搜索">
+          <span aria-hidden="true">⌕</span>
+          <span class="tz-search-label">搜索站内内容</span>
+        </button>
+        <button type="button" class="tz-mobile-toggle" id="tzMobileToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="tzMobileDrawer">
+          ☰
+        </button>
       </div>
     </div>
   </header>
+
+  <div class="tz-drawer-backdrop" id="tzDrawerBackdrop"></div>
+  <aside class="tz-drawer" id="tzMobileDrawer" aria-label="移动端导航菜单">
+    <div class="tz-drawer-header">
+      <a href="index.html" class="tz-brand"><span class="tz-brand-mark">◈</span><span>梯子指南</span></a>
+      <button type="button" class="tz-drawer-close" id="tzDrawerClose" aria-label="关闭菜单">✕</button>
+    </div>
+    <a href="index.html" class="tz-drawer-link">首页</a>
+    <a href="topics/index.html" class="tz-drawer-link">梯子推荐与选购指南</a>
+    <a href="reviews/index.html" class="tz-drawer-link">机场评测列表</a>
+    <a href="coupons/index.html" class="tz-drawer-link">套餐与优惠码</a>
+    <div class="tz-drawer-group-title">教程与科普</div>
+    <a href="kb/index.html" class="tz-drawer-link">客户端教程与知识库</a>
+    <a href="posts/index.html" class="tz-drawer-link">线路与协议科普文章</a>
+    <a href="docs/index.html" class="tz-drawer-link">文档与故障排查</a>
+    <a href="ai-tools/index.html" class="tz-drawer-link">AI 工具导航</a>
+    <div class="tz-drawer-group-title">帮助与站点</div>
+    <a href="faq/index.html" class="tz-drawer-link">常见问题 FAQ</a>
+    <a href="about/index.html" class="tz-drawer-link">关于梯子指南</a>
+  </aside>
+
+  <div class="tz-search-modal" id="tzSearchModal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="tz-search-dialog">
+      <div class="tz-search-input-wrap">
+        <span aria-hidden="true" style="color:var(--accent-emerald);">⌕</span>
+        <input type="search" id="tzSearchInput" placeholder="输入关键词：如 快狸、极连云、Clash、软路由、优惠码..." autocomplete="off">
+        <button type="button" class="tz-drawer-close" id="tzSearchClose" aria-label="关闭搜索">✕</button>
+      </div>
+      <div class="tz-search-results" id="tzSearchResults"></div>
+    </div>
+  </div>
 
   <!-- Hero Portal: Dual Column Hardcore Benchmark Stream -->
   <section class="hero-portal">
     <div class="container">
       <div class="hero-banner-grid">
         
-        <!-- Left Column: Hardcore Benchmark Slogan Stream -->
+        <!-- Left Column: Brand Value & Clear Intro -->
         <div class="hero-left-col">
-          <div class="hero-meta-badge">BENCHMARK // 7×24H 实时监控 · 拒绝云测评</div>
-          <h1 class="hero-heading">2026 稳定机场推荐与科学上网专线实测指南</h1>
-          <p class="hero-subtitle">拿真实丢包率说话 · 晚高峰千兆压测 · IPLC/IEPL 专线与 AI/4K 流媒体原生解锁实录</p>
+          <div class="hero-meta-badge">梯子指南 · 暗夜翡翠网络指南</div>
+          <h1 class="hero-heading">2026梯子推荐与机场深度测评，如何选择稳定好用的梯子？</h1>
+          <p class="hero-subtitle">梯子指南整理热门机场、梯子套餐、节点线路与客户端使用教程，通过品牌资料、价格对比及实际使用分析，帮助你了解不同机场的特点，选择适合自己的网络服务。</p>
           
           <div class="hero-ctas">
-            <a href="#recommended" class="btn-ancient btn-primary-bronze">查看本周实测天梯榜 →</a>
-            <a href="topics/index.html" class="btn-ancient btn-secondary-bronze">进入大词专题中枢</a>
+            <a href="#recommended" class="btn-ancient btn-primary-bronze">查看热门机场推荐 →</a>
+            <a href="topics/index.html" class="btn-ancient btn-secondary-bronze">进入选购指南</a>
           </div>
         </div>
 
-        <!-- Middle Column: Elegant Patina Divider (Vertical Line) -->
+        <!-- Middle Column: Subtle Divider -->
         <div class="hero-divider-col">
           <div class="hero-vertical-line"></div>
         </div>
 
-        <!-- Right Column: Precision Chipset & Terminal Illustration -->
+        <!-- Right Column: Original Emerald Dawn Stairway Artwork -->
         <div class="hero-right-col">
-          <div class="terminal-chip-card">
-            <div class="terminal-top-bar">
-              <div class="terminal-dots">
-                <span class="t-dot t-dot-red"></span>
-                <span class="t-dot t-dot-yellow"></span>
-                <span class="t-dot t-dot-green"></span>
-              </div>
-              <span class="mono">NODE_PROBE // KERNEL v6.12-META</span>
-            </div>
+          <div class="hero-stair-canvas" id="heroStairCanvas" aria-label="深色山谷与云层之上通往翡翠晨光的立体阶梯艺术插画">
+            <svg viewBox="0 0 520 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+              <defs>
+                <radialGradient id="dawnGlow" cx="50%" cy="22%" r="58%">
+                  <stop offset="0%" stop-color="#42CFAC" stop-opacity="0.42"/>
+                  <stop offset="42%" stop-color="#66B9D8" stop-opacity="0.16"/>
+                  <stop offset="100%" stop-color="#0C1211" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#0C1514"/>
+                  <stop offset="55%" stop-color="#111D1B"/>
+                  <stop offset="100%" stop-color="#0C1211"/>
+                </linearGradient>
+                <linearGradient id="stairTop" x1="260" y1="88" x2="260" y2="305" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#42CFAC" stop-opacity="0.72"/>
+                  <stop offset="45%" stop-color="#294840" stop-opacity="0.92"/>
+                  <stop offset="100%" stop-color="#182522"/>
+                </linearGradient>
+                <linearGradient id="mistGrad" x1="0" y1="210" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#42CFAC" stop-opacity="0"/>
+                  <stop offset="65%" stop-color="#13221F" stop-opacity="0.65"/>
+                  <stop offset="100%" stop-color="#0C1211" stop-opacity="0.95"/>
+                </linearGradient>
+              </defs>
 
-            <div class="terminal-content">
-              <!-- Precision Chipset Vector Graphic with Particles & Traces -->
-              <div class="chipset-svg-wrap">
-                <svg width="280" height="130" viewBox="0 0 280 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <!-- PCB Grid traces -->
-                  <path d="M20 65 H70 L95 40 H185 L210 65 H260" stroke="#1E2926" stroke-width="1.5" stroke-dasharray="3 3"/>
-                  <path d="M40 95 H85 L110 70 H170 L195 95 H240" stroke="#1E2926" stroke-width="1.5"/>
-                  <path d="M60 30 H100 L120 50 H160 L180 30 H220" stroke="#1E2926" stroke-width="1.5"/>
-                  
-                  <!-- Central Hardware Chip Package -->
-                  <rect x="100" y="35" width="80" height="60" rx="2" fill="#0D1311" stroke="#64B5A5" stroke-width="1.5"/>
-                  <!-- Silicon Core Inner Die -->
-                  <rect x="114" y="47" width="52" height="36" rx="1" fill="#16201D" stroke="rgba(100,181,165,0.4)" stroke-width="1"/>
-                  <text x="140" y="65" text-anchor="middle" fill="#E2E8E5" font-family="JetBrains Mono" font-size="8.5" font-weight="700">IPLC-ASIC</text>
-                  <text x="140" y="76" text-anchor="middle" fill="#64B5A5" font-family="JetBrains Mono" font-size="7">0.05% LOSS</text>
-                  
-                  <!-- Copper Pins (Left & Right) -->
-                  <line x1="94" y1="45" x2="100" y2="45" stroke="#64B5A5" stroke-width="1.5"/>
-                  <line x1="94" y1="55" x2="100" y2="55" stroke="#64B5A5" stroke-width="1.5"/>
-                  <line x1="94" y1="65" x2="100" y2="65" stroke="#64B5A5" stroke-width="1.5"/>
-                  <line x1="94" y1="75" x2="100" y2="75" stroke="#64B5A5" stroke-width="1.5"/>
-                  <line x1="94" y1="85" x2="100" y2="85" stroke="#64B5A5" stroke-width="1.5"/>
+              <!-- Sky & Emerald Dawn -->
+              <rect width="520" height="320" fill="url(#skyGrad)"/>
+              <ellipse cx="260" cy="76" rx="220" ry="120" fill="url(#dawnGlow)"/>
 
-                  <line x1="180" y1="45" x2="186" y2="45" stroke="#64B5A5" stroke-width="1.5"/>
-                  <line x1="180" y1="55" x2="186" y2="55" stroke="#64B5A5" stroke-width="1.5"/>
-                  <line x1="180" y1="65" x2="186" y2="65" stroke="#64B5A5" stroke-width="1.5"/>
-                  <line x1="180" y1="75" x2="186" y2="75" stroke="#64B5A5" stroke-width="1.5"/>
-                  <line x1="180" y1="85" x2="186" y2="85" stroke="#64B5A5" stroke-width="1.5"/>
+              <!-- Subtle Starlight -->
+              <circle cx="72" cy="48" r="1.2" fill="#CBD6D2" opacity="0.55"/>
+              <circle cx="132" cy="34" r="1" fill="#66B9D8" opacity="0.6"/>
+              <circle cx="195" cy="56" r="1.3" fill="#F1F5F4" opacity="0.45"/>
+              <circle cx="348" cy="42" r="1.1" fill="#42CFAC" opacity="0.65"/>
+              <circle cx="422" cy="64" r="1.4" fill="#CBD6D2" opacity="0.5"/>
+              <circle cx="468" cy="36" r="1" fill="#66B9D8" opacity="0.45"/>
+              <circle cx="96" cy="96" r="0.9" fill="#F1F5F4" opacity="0.35"/>
 
-                  <!-- Data Flow Optical Particles -->
-                  <circle cx="50" cy="65" r="2" fill="#7FE2CE">
-                    <animate attributeName="cx" values="20;100" dur="2s" repeatCount="indefinite"/>
-                    <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/>
-                  </circle>
-                  <circle cx="230" cy="65" r="2" fill="#7FE2CE">
-                    <animate attributeName="cx" values="180;260" dur="2s" repeatCount="indefinite"/>
-                    <animate attributeName="opacity" values="1;0" dur="2s" repeatCount="indefinite"/>
-                  </circle>
+              <!-- Distant Mountain Silhouettes -->
+              <path d="M0 218 L78 156 L154 196 L236 138 L314 188 L398 144 L474 184 L520 162 L520 320 L0 320 Z" fill="#101B19" opacity="0.88"/>
+              <path d="M0 246 L94 188 L178 224 L260 176 L354 222 L438 182 L520 216 L520 320 L0 320 Z" fill="#13201D" opacity="0.92"/>
 
-                  <!-- Status Beacon in Chip -->
-                  <circle cx="106" cy="41" r="2" fill="#64B5A5"/>
-                </svg>
-              </div>
+              <!-- Soft Cloud / Valley Mist Layers -->
+              <ellipse cx="110" cy="238" rx="140" ry="26" fill="#42CFAC" opacity="0.06"/>
+              <ellipse cx="410" cy="244" rx="150" ry="28" fill="#66B9D8" opacity="0.06"/>
 
-              <!-- Terminal Telemetry Data Log Stream -->
-              <div class="telemetry-stream">
-                <div class="stream-row">
-                  <span>&gt; PROBE_SHANGHAI_BGP:</span>
-                  <span class="stream-val-good">21:00 RTT 16.4ms</span>
-                </div>
-                <div class="stream-row">
-                  <span>&gt; PACKET_DROP_RATE:</span>
-                  <span class="stream-val-good">0.00% (1000 PKT)</span>
-                </div>
-                <div class="stream-row">
-                  <span>&gt; RESIDENTIAL_ISP_AUDIT:</span>
-                  <span style="color:#7FE2CE;">PASS [NETFLIX 4K]</span>
-                </div>
-                <div class="stream-row" style="color:var(--text-dim); margin-top:2px;">
-                  <span>&gt; STATUS: CONTINUOUS SAMPLING</span>
-                  <span class="stream-cursor"></span>
-                </div>
-              </div>
-            </div>
+              <!-- Distant Emerald Horizon Arch / Dawn Beacon -->
+              <circle cx="260" cy="84" r="24" fill="#42CFAC" opacity="0.16"/>
+              <circle cx="260" cy="84" r="10" fill="#42CFAC" opacity="0.45"/>
+              <circle cx="260" cy="84" r="3.5" fill="#F1F5F4" opacity="0.95"/>
+
+              <!-- 3D Perspective Stairway Ascending Toward Emerald Dawn -->
+              <polygon points="244,98 276,98 378,312 142,312" fill="url(#stairTop)" opacity="0.35"/>
+
+              <!-- Individual Sculpted Steps (Far to Near) -->
+              <g stroke="#42CFAC" stroke-opacity="0.45" stroke-width="1">
+                <rect x="242" y="106" width="36" height="5" rx="1" fill="#2A4D45" opacity="0.9"/>
+                <rect x="234" y="118" width="52" height="6" rx="1" fill="#23413A" opacity="0.92"/>
+                <rect x="224" y="132" width="72" height="8" rx="1.5" fill="#1E3832" opacity="0.95"/>
+                <rect x="212" y="149" width="96" height="10" rx="1.5" fill="#1B322C"/>
+                <rect x="198" y="169" width="124" height="12" rx="2" fill="#182C27"/>
+                <rect x="182" y="192" width="156" height="15" rx="2" fill="#162723"/>
+                <rect x="164" y="219" width="192" height="18" rx="2.5" fill="#14231F"/>
+                <rect x="144" y="250" width="232" height="22" rx="3" fill="#121F1C"/>
+                <rect x="122" y="286" width="276" height="26" rx="3" fill="#101B19"/>
+              </g>
+
+              <!-- Subtle Step Edge Highlights -->
+              <g stroke="#6BE0C2" stroke-opacity="0.55" stroke-width="1.2">
+                <line x1="242" y1="106" x2="278" y2="106"/>
+                <line x1="234" y1="118" x2="286" y2="118"/>
+                <line x1="224" y1="132" x2="296" y2="132"/>
+                <line x1="212" y1="149" x2="308" y2="149"/>
+                <line x1="198" y1="169" x2="322" y2="169"/>
+                <line x1="182" y1="192" x2="338" y2="192"/>
+              </g>
+
+              <!-- Foreground Valley Mist -->
+              <rect y="220" width="520" height="100" fill="url(#mistGrad)"/>
+            </svg>
           </div>
         </div>
 
@@ -214,7 +278,7 @@
       <div class="section-title-wrap">
         <div>
           <h2 class="section-title">2026 核心推荐机场评测榜单</h2>
-          <p class="section-subtext">基于三大运营商晚 21:00 晚高峰实测数据 · 7×24H 自动化探针持续监测</p>
+          <p class="section-subtext">按品牌套餐资料、线路特点与日常使用场景整理，优先展示快狸、极连云、光年梯</p>
         </div>
       </div>
 
@@ -231,29 +295,75 @@
       <div class="airports-grid">
         
         <!-- 1. 快狸 -->
-        <article class="airport-card" data-cats="iplc streaming">
+        <article class="airport-card" data-cats="iplc budget metered streaming">
           <div class="card-top-line">
-            <span class="card-type-tag">IEPL 专线</span>
-            <span class="card-feature-badge">晚高峰保障</span>
+            <span class="card-type-tag">IEPL / IPLC 专线</span>
+            <span class="card-feature-badge">开业于 2023 · 8折码 kl888</span>
           </div>
           <h3 class="card-name">快狸 (KuaiLi)</h3>
-          <p class="card-meta-line">自研客户端与专用极速线路，晚高峰 4K 秒开</p>
+          <p class="card-meta-line">专为极客、跨境电商与外贸打造，VLESS/专线60+节点，AI与流媒体全解锁，不限设备在线</p>
           <div class="card-kv-grid">
-            <div class="card-kv-item"><span class="card-kv-label">支持协议</span><span class="card-kv-val">专用 / IEPL</span></div>
-            <div class="card-kv-item"><span class="card-kv-label">节点覆盖</span><span class="card-kv-val">港/日/新/美</span></div>
+            <div class="card-kv-item"><span class="card-kv-label">月付 / 年付</span><span class="card-kv-val">小狸 ¥17.6/150G · 森狸 ¥8/66G</span></div>
+            <div class="card-kv-item"><span class="card-kv-label">永久不限时</span><span class="card-kv-val">狸王 ¥99 / 100GB</span></div>
           </div>
           <div class="card-price-row">
-            <div><span class="price-main">¥15.00</span><span class="price-period"> /月起</span></div>
-            <span style="font-size:0.75rem; color:var(--text-patina);">50GB~1000GB</span>
+            <div><span class="price-main">¥12.00</span><span class="price-period"> /月起 (8折)</span></div>
+            <span style="font-size:0.75rem; color:var(--text-patina);">66GB~1TB / 永久包</span>
           </div>
           <div class="card-actions">
-            <a href="https://aolaiyun01.kuailiaff.com/#/?code=OYKzjZdm" target="_blank" rel="sponsored nofollow" class="btn-card-direct">官网直达 / 注册 ↗</a>
-            <a href="reviews/kuaili-review.html" class="btn-card-review">评测报告</a>
+            <a href="https://aolaiyun01.kuailiaff.com/#/?code=OYKzjZdm" target="_blank" rel="sponsored nofollow" class="btn-card-direct">前往官网 ↗</a>
+            <a href="reviews/kuaili-review.html" class="btn-card-review">八款套餐详情</a>
           </div>
-          <a href="coupons/index.html#kuaili" class="card-coupon-inline">[查看专属优惠码]</a>
+          <a href="coupons/index.html#kuaili" class="card-coupon-inline">[复制 8 折优惠码 kl888]</a>
         </article>
 
-        <!-- 2. 边缘节点 -->
+        <!-- 2. 极连云 -->
+        <article class="airport-card" data-cats="iplc budget metered streaming">
+          <div class="card-top-line">
+            <span class="card-type-tag">IPLC 专线</span>
+            <span class="card-feature-badge">优惠码 jly888</span>
+          </div>
+          <h3 class="card-name">极连云 (JiLian)</h3>
+          <p class="card-meta-line">提供均衡月付 100GB 入门套餐与 600GB 大容量不限时流量包，兼顾日常办公与备用</p>
+          <div class="card-kv-grid">
+            <div class="card-kv-item"><span class="card-kv-label">月付入门</span><span class="card-kv-val">¥18/月 · 100GB</span></div>
+            <div class="card-kv-item"><span class="card-kv-label">不限时套餐</span><span class="card-kv-val">¥399 一次性 · 600GB</span></div>
+          </div>
+          <div class="card-price-row">
+            <div><span class="price-main">¥18.00</span><span class="price-period"> /月起</span></div>
+            <span style="font-size:0.75rem; color:var(--text-patina);">100GB 月付 / 600GB 不限时</span>
+          </div>
+          <div class="card-actions">
+            <a href="https://haozevpn02.jlyvipaff.com/#/?code=PeduYWnr" target="_blank" rel="sponsored nofollow" class="btn-card-direct">前往官网 ↗</a>
+            <a href="reviews/jilian-review.html" class="btn-card-review">评测报告</a>
+          </div>
+          <a href="coupons/index.html#jilian" class="card-coupon-inline">[复制优惠码 jly888]</a>
+        </article>
+
+        <!-- 3. 光年梯 -->
+        <article class="airport-card" data-cats="iplc budget streaming">
+          <div class="card-top-line">
+            <span class="card-type-tag">IEPL 专线</span>
+            <span class="card-feature-badge">优惠码 gnt80</span>
+          </div>
+          <h3 class="card-name">光年梯 (GuangNian)</h3>
+          <p class="card-meta-line">新加坡团队技术运维，IEPL 专线延迟低，提供月付 110GB 与限时年付轻量套餐</p>
+          <div class="card-kv-grid">
+            <div class="card-kv-item"><span class="card-kv-label">月付入门</span><span class="card-kv-val">¥18/月 · 110GB</span></div>
+            <div class="card-kv-item"><span class="card-kv-label">年付限时</span><span class="card-kv-val">¥89/年 · 50GB/月</span></div>
+          </div>
+          <div class="card-price-row">
+            <div><span class="price-main">¥18.00</span><span class="price-period"> /月起</span></div>
+            <span style="font-size:0.75rem; color:var(--text-patina);">110GB 月付 / ¥89 年付</span>
+          </div>
+          <div class="card-actions">
+            <a href="https://1579.gntaff.com/#/?code=PzvG9uPl" target="_blank" rel="sponsored nofollow" class="btn-card-direct">前往官网 ↗</a>
+            <a href="reviews/guangnian-review.html" class="btn-card-review">评测报告</a>
+          </div>
+          <a href="coupons/index.html#gnt" class="card-coupon-inline">[复制优惠码 gnt80]</a>
+        </article>
+
+        <!-- 4. 边缘节点 -->
         <article class="airport-card" data-cats="iplc streaming">
           <div class="card-top-line">
             <span class="card-type-tag">全 IPLC 专线</span>
@@ -270,13 +380,13 @@
             <span style="font-size:0.75rem; color:var(--text-patina);">80GB起/支持年付</span>
           </div>
           <div class="card-actions">
-            <a href="https://everett7623.edgenovaaff.cc/#/register?code=tT3McfnN" target="_blank" rel="sponsored nofollow" class="btn-card-direct">官网直达 / 注册 ↗</a>
+            <a href="https://everett7623.edgenovaaff.cc/#/register?code=tT3McfnN" target="_blank" rel="sponsored nofollow" class="btn-card-direct">前往官网 ↗</a>
             <a href="reviews/edgenova-review.html" class="btn-card-review">评测报告</a>
           </div>
           <a href="coupons/index.html#edgenova" class="card-coupon-inline">[查看专属优惠码]</a>
         </article>
 
-        <!-- 3. 可信云 -->
+        <!-- 5. 可信云 -->
         <article class="airport-card" data-cats="iplc budget streaming">
           <div class="card-top-line">
             <span class="card-type-tag">IEPL / IPLC</span>
@@ -293,13 +403,13 @@
             <span style="font-size:0.75rem; color:var(--text-patina);">60GB起/年付96</span>
           </div>
           <div class="card-actions">
-            <a href="https://yp76688.kosingaff.com/#/register?code=KJxZyDig" target="_blank" rel="sponsored nofollow" class="btn-card-direct">官网直达 / 注册 ↗</a>
+            <a href="https://yp76688.kosingaff.com/#/register?code=KJxZyDig" target="_blank" rel="sponsored nofollow" class="btn-card-direct">前往官网 ↗</a>
             <a href="reviews/kosing-review.html" class="btn-card-review">评测报告</a>
           </div>
           <a href="coupons/index.html#kosing" class="card-coupon-inline">[查看专属优惠码]</a>
         </article>
 
-        <!-- 4. 速界 -->
+        <!-- 6. 速界 -->
         <article class="airport-card" data-cats="budget streaming">
           <div class="card-top-line">
             <span class="card-type-tag">BGP + 专线</span>
@@ -316,56 +426,10 @@
             <span style="font-size:0.75rem; color:var(--text-patina);">50GB~120GB</span>
           </div>
           <div class="card-actions">
-            <a href="https://lqy001.speedworldaff.com/#/?code=ysM6ozIh" target="_blank" rel="sponsored nofollow" class="btn-card-direct">官网直达 / 注册 ↗</a>
+            <a href="https://lqy001.speedworldaff.com/#/?code=ysM6ozIh" target="_blank" rel="sponsored nofollow" class="btn-card-direct">前往官网 ↗</a>
             <a href="reviews/speedworld-review.html" class="btn-card-review">评测报告</a>
           </div>
           <a href="coupons/index.html#speedworld" class="card-coupon-inline">[查看专属优惠码]</a>
-        </article>
-
-        <!-- 5. 光年梯 -->
-        <article class="airport-card" data-cats="iplc streaming">
-          <div class="card-top-line">
-            <span class="card-type-tag">IEPL 专线</span>
-            <span class="card-feature-badge">海外运营</span>
-          </div>
-          <h3 class="card-name">光年梯 (GuangNian)</h3>
-          <p class="card-meta-line">新加坡团队技术运维，抗封锁能力强，延迟低</p>
-          <div class="card-kv-grid">
-            <div class="card-kv-item"><span class="card-kv-label">支持协议</span><span class="card-kv-val">Shadowsocks</span></div>
-            <div class="card-kv-item"><span class="card-kv-label">节点覆盖</span><span class="card-kv-val">25+ 热门地区</span></div>
-          </div>
-          <div class="card-price-row">
-            <div><span class="price-main">¥18.00</span><span class="price-period"> /月起</span></div>
-            <span style="font-size:0.75rem; color:var(--text-patina);">110GB/月</span>
-          </div>
-          <div class="card-actions">
-            <a href="https://1579.gntaff.com/#/?code=PzvG9uPl" target="_blank" rel="sponsored nofollow" class="btn-card-direct">官网直达 / 注册 ↗</a>
-            <a href="reviews/guangnian-review.html" class="btn-card-review">评测报告</a>
-          </div>
-          <a href="coupons/index.html#gnt" class="card-coupon-inline">[查看专属优惠码]</a>
-        </article>
-
-        <!-- 6. 极连云 -->
-        <article class="airport-card" data-cats="iplc budget">
-          <div class="card-top-line">
-            <span class="card-type-tag">IPLC 专线</span>
-            <span class="card-feature-badge">低门槛月付</span>
-          </div>
-          <h3 class="card-name">极连云 (JiLian)</h3>
-          <p class="card-meta-line">小额尝鲜优选，专线传输稳定，适合预算有限用户</p>
-          <div class="card-kv-grid">
-            <div class="card-kv-item"><span class="card-kv-label">支持协议</span><span class="card-kv-val">通用订阅</span></div>
-            <div class="card-kv-item"><span class="card-kv-label">节点覆盖</span><span class="card-kv-val">港日美韩</span></div>
-          </div>
-          <div class="card-price-row">
-            <div><span class="price-main">¥9.90</span><span class="price-period"> /月起</span></div>
-            <span style="font-size:0.75rem; color:var(--text-patina);">60GB~100GB</span>
-          </div>
-          <div class="card-actions">
-            <a href="https://haozevpn02.jlyvipaff.com/#/?code=PeduYWnr" target="_blank" rel="sponsored nofollow" class="btn-card-direct">官网直达 / 注册 ↗</a>
-            <a href="reviews/jilian-review.html" class="btn-card-review">评测报告</a>
-          </div>
-          <a href="coupons/index.html#jilian" class="card-coupon-inline">[查看专属优惠码]</a>
         </article>
 
         <!-- 7. 云图 -->
@@ -607,40 +671,40 @@
     <div class="container">
       <div class="section-title-wrap">
         <div>
-          <h2 class="section-title">最新客户端调优与技术科普</h2>
-          <p class="section-subtext">长尾搜索词覆盖 · 深入浅出的出海工程白皮书</p>
+          <h2 class="section-title">最新客户端教程与网络知识</h2>
+          <p class="section-subtext">客户端配置实操 · 常见网络原理与排错指南</p>
         </div>
       </div>
 
-      <!-- Core SEO Topic Hubs Cluster -->
-      <div style="margin-bottom:44px; padding:24px; background:var(--bg-card); border:1px solid var(--border-bronze); border-radius:8px;">
+      <!-- Topic Guides Section -->
+      <div style="margin-bottom:44px; padding:24px; background:var(--bg-card); border:1px solid var(--border-patina); border-radius:16px;">
         <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px; margin-bottom:18px;">
           <div>
-            <h2 class="section-title" style="font-size:1.35rem; margin-bottom:4px;">🧭 2026 核心大词专题集群入口</h2>
-            <p class="section-subtext" style="margin:0;">按核心搜索意图直达专题枢纽 · 系统整合榜单、深度评测与技术知识库</p>
+            <h2 class="section-title" style="font-size:1.35rem; margin-bottom:4px;">梯子推荐与机场选购指南</h2>
+            <p class="section-subtext" style="margin:0;">按常见使用需求分类整理，方便快速找到合适的线路与教程</p>
           </div>
-          <a href="topics/index.html" style="font-size:0.85rem; color:var(--accent-verdigris);">查看全部核心专题 →</a>
+          <a href="topics/index.html" style="font-size:0.88rem; color:var(--accent-emerald);">查看全部选购指南 →</a>
         </div>
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px;">
-          <a href="topics/airport-recommendation.html" style="display:block; padding:16px; border:1px solid var(--border-patina); border-radius:6px; text-decoration:none; color:inherit;">
-            <div style="font-family:var(--font-mono); font-size:0.72rem; color:var(--accent-bronze); margin-bottom:6px;">HUB 01 // 核心大词入口</div>
-            <div style="font-weight:700; font-size:1rem; margin-bottom:6px; color:var(--text-primary);">2026 稳定机场与梯子推荐总览</div>
-            <div style="font-size:0.82rem; color:var(--text-secondary); line-height:1.6;">聚合 IPLC/IEPL 企业专线梯队、运营商适配建议与 17 家实测评测入口。</div>
+          <a href="topics/airport-recommendation.html" style="display:block; padding:18px; background:var(--bg-elevated); border:1px solid var(--border-patina); border-radius:14px; text-decoration:none; color:inherit;">
+            <div style="font-family:var(--font-mono); font-size:0.74rem; color:var(--accent-emerald); margin-bottom:6px;">热门机场推荐</div>
+            <div style="font-weight:700; font-size:1rem; margin-bottom:6px; color:var(--text-primary);">稳定机场推荐与选购总览</div>
+            <div style="font-size:0.85rem; color:var(--text-secondary); line-height:1.65;">整理不同价位专线特点、运营商适配建议及 17 家品牌档案入口。</div>
           </a>
-          <a href="topics/streaming-ai-unlock.html" style="display:block; padding:16px; border:1px solid var(--border-patina); border-radius:6px; text-decoration:none; color:inherit;">
-            <div style="font-family:var(--font-mono); font-size:0.72rem; color:var(--accent-bronze); margin-bottom:6px;">HUB 02 // AI 与流媒体专题</div>
-            <div style="font-weight:700; font-size:1rem; margin-bottom:6px; color:var(--text-primary);">ChatGPT/Claude 与 Netflix 解锁专题</div>
-            <div style="font-size:0.82rem; color:var(--text-secondary); line-height:1.6;">纯净原生住宅 IP、家宽双 ISP 防降智攻略与 4K/8K 极速流媒体专线推荐。</div>
+          <a href="topics/streaming-ai-unlock.html" style="display:block; padding:18px; background:var(--bg-elevated); border:1px solid var(--border-patina); border-radius:14px; text-decoration:none; color:inherit;">
+            <div style="font-family:var(--font-mono); font-size:0.74rem; color:var(--accent-glacier); margin-bottom:6px;">AI 工具与海外影音</div>
+            <div style="font-weight:700; font-size:1rem; margin-bottom:6px; color:var(--text-primary);">ChatGPT、Claude 与流媒体网络指南</div>
+            <div style="font-size:0.85rem; color:var(--text-secondary); line-height:1.65;">说明节点地区选择、防风控分流配置与常见播放异常排查方法。</div>
           </a>
-          <a href="topics/cheap-backup-nodes.html" style="display:block; padding:16px; border:1px solid var(--border-patina); border-radius:6px; text-decoration:none; color:inherit;">
-            <div style="font-family:var(--font-mono); font-size:0.72rem; color:var(--accent-bronze); margin-bottom:6px;">HUB 03 // 性价比与备用专题</div>
-            <div style="font-weight:700; font-size:1rem; margin-bottom:6px; color:var(--text-primary);">便宜机场与不限时按量备用节点</div>
-            <div style="font-size:0.82rem; color:var(--text-secondary); line-height:1.6;">月付 10 元以内低门槛专线、永久有效流量包及主力+备用双保险容灾方案。</div>
+          <a href="topics/cheap-backup-nodes.html" style="display:block; padding:18px; background:var(--bg-elevated); border:1px solid var(--border-patina); border-radius:14px; text-decoration:none; color:inherit;">
+            <div style="font-family:var(--font-mono); font-size:0.74rem; color:var(--accent-warm); margin-bottom:6px;">低价与备用方案</div>
+            <div style="font-weight:700; font-size:1rem; margin-bottom:6px; color:var(--text-primary);">低价套餐与不限时备用网络选择</div>
+            <div style="font-size:0.85rem; color:var(--text-secondary); line-height:1.65;">整理低门槛月付套餐、不限时按量流量包及客户端备用切换配置。</div>
           </a>
         </div>
       </div>
 
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px;">
+      <div class="tz-two-col-grid">
         <!-- Left: KB Tutorials -->
         <div>
           <h3 style="font-family:var(--font-serif); font-size:1.1rem; color:var(--accent-verdigris); margin-bottom:16px;">
@@ -708,7 +772,7 @@
         </div>
       </div>
 
-      <!-- Homepage Answer-First FAQ Section -->
+      <!-- Homepage FAQ Section -->
       <div style="margin-top:44px; padding:24px; background:var(--bg-card); border:1px solid var(--border-patina); border-radius:8px;">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
           <h2 class="section-title" style="font-size:1.3rem; margin:0;">❓ 新手选购高频核心问答 (FAQ)</h2>
@@ -733,55 +797,54 @@
   </section>
 
   <!-- Global Footer -->
-  <footer class="site-footer">
+    <footer class="tz-footer">
     <div class="container">
-      <div class="footer-main-grid">
+      <div class="tz-footer-grid">
         <div>
-          <div class="site-brand" style="margin-bottom: 12px;">
-            <span class="brand-glyph">◈</span>
+          <a href="index.html" class="tz-brand" style="margin-bottom:12px;">
+            <span class="tz-brand-mark" aria-hidden="true">◈</span>
             <span>梯子指南</span>
-          </div>
-          <p style="font-size:0.82rem; color:var(--text-patina); line-height:1.7;">
-            专注全球跨国专线传输拓扑、流媒体解锁及客户端工程调优的独立测评博客。坚持第三方自费实测，提供纯净真实的跨境网络性能基准。
+          </a>
+          <p style="font-size:0.86rem; line-height:1.75; color:var(--text-muted); margin-top:10px;">
+            梯子指南（tizizhan.org）整理主流机场套餐资料、线路架构对比、全平台客户端配置教程与常见网络排错指南，帮助读者理性对比并选择适合自己的网络服务。
           </p>
         </div>
 
         <div>
-          <div class="footer-col-title">导航目录</div>
-          <ul class="footer-col-links">
-            <li><a href="#recommended">推荐专线机场</a></li>
-            <li><a href="topics/index.html">核心大词专题</a></li>
+          <div class="tz-footer-title">核心栏目</div>
+          <ul class="tz-footer-links">
+            <li><a href="topics/index.html">梯子推荐与选购指南</a></li>
+            <li><a href="reviews/index.html">机场深度评测</a></li>
+            <li><a href="coupons/index.html">套餐与优惠码</a></li>
             <li><a href="ai-tools/index.html">AI 工具导航</a></li>
-            <li><a href="kb/index.html">知识库教程</a></li>
-            <li><a href="posts/index.html">深度科普文章</a></li>
-            <li><a href="coupons/index.html">机场优惠券代码</a></li>
           </ul>
         </div>
 
         <div>
-          <div class="footer-col-title">支持与解答</div>
-          <ul class="footer-col-links">
-            <li><a href="faq/index.html">机场选购 FAQ</a></li>
-            <li><a href="links/index.html">友情链接伙伴</a></li>
-            <li><a href="about/index.html">关于本站测评</a></li>
-            <li><a href="privacy/index.html">隐私权保护政策</a></li>
+          <div class="tz-footer-title">教程与知识</div>
+          <ul class="tz-footer-links">
+            <li><a href="kb/index.html">客户端配置知识库</a></li>
+            <li><a href="posts/index.html">线路与协议对比文章</a></li>
+            <li><a href="docs/index.html">故障排查手册</a></li>
+            <li><a href="faq/index.html">常见问题 FAQ</a></li>
           </ul>
         </div>
 
         <div>
-          <div class="footer-col-title">合规声明</div>
-          <ul class="footer-col-links">
-            <li><a href="about/index.html#disclaimer">法律免责声明</a></li>
-            <li><a href="privacy/index.html">隐私与服务条款</a></li>
-            <li><a href="sitemap.html">HTML 网站地图</a></li>
-            <li><a href="feed.xml">RSS 订阅源</a></li>
+          <div class="tz-footer-title">站点信息</div>
+          <ul class="tz-footer-links">
+            <li><a href="about/index.html">关于梯子指南</a></li>
+            <li><a href="privacy/index.html">隐私与免责条款</a></li>
+            <li><a href="links/index.html">友情链接</a></li>
+            <li><a href="sitemap.html">全站导航地图</a></li>
+            <li><a href="feed.xml">RSS 订阅</a></li>
           </ul>
         </div>
       </div>
 
-      <div class="footer-bottom-bar">
-        <div>© 2026 梯子指南. ALL RIGHTS RESERVED. 纯静态毫秒级加载架构.</div>
-        <div class="mono" style="color:var(--text-dim);">STATION: CAN-1 / SHA-1 / PEK-1</div>
+      <div class="tz-footer-bottom">
+        <div>© 2026 梯子指南 (tizizhan.org). 内容仅供网络技术学习与合规跨境办公参考。</div>
+        <div><a href="about/index.html#affiliate" style="color:var(--accent-emerald);">推广关系披露与更新说明 →</a></div>
       </div>
     </div>
   </footer>

@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>全站 HTML 网站地图与内容索引导航 | 梯子指南</title>
-  <meta name="description" content="梯子指南完整HTML网站地图与全站63页内容索引导航：按2026核心大词专题集群、17家主流IPLC与IEPL专线机场独立评测、线路与协议横向测评长文、全平台科学上网客户端配置知识库、故障排查文档及独家优惠码分类聚合，方便读者与搜索引擎蜘蛛快速直达全站任意权威页面。">
+  <meta name="description" content="梯子指南完整HTML网站地图与全站63页内容索引导航：按2026精选选购指南、17家主流IPLC与IEPL专线机场独立评测、线路与协议横向测评长文、全平台科学上网客户端配置知识库、故障排查文档及独家优惠码分类聚合，方便读者与搜索引擎蜘蛛快速直达全站任意权威页面。">
   <link rel="canonical" href="https://tizizhan.org/sitemap.html">
   <link rel="alternate" type="application/rss+xml" title="梯子指南 RSS" href="https://tizizhan.org/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="梯子指南">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="全站 HTML 网站地图与内容索引导航 | 梯子指南">
-  <meta property="og:description" content="梯子指南完整HTML网站地图与全站页面索引导航：按核心大词专题、机场评测、科普对比与知识库分类聚合。">
+  <meta property="og:description" content="梯子指南完整HTML网站地图与全站页面索引导航：按精选选购指南、机场评测、科普对比与知识库分类聚合。">
   <meta property="og:url" content="https://tizizhan.org/sitemap.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -20,20 +20,88 @@
   </script>
 </head>
 <body>
-  <header class="sticky-header">
-    <div class="container header-row">
-      <a href="index.html" class="site-brand"><span class="brand-glyph">◈</span><span>梯子指南</span></a>
-      <nav class="site-nav">
-        <a href="index.html#recommended" class="nav-link">推荐机场</a>
-        <a href="topics/index.html" class="nav-link">核心专题</a>
-        <a href="reviews/index.html" class="nav-link">深度评测</a>
-        <a href="kb/index.html" class="nav-link">知识库</a>
-        <a href="posts/index.html" class="nav-link">科普文章</a>
-        <a href="coupons/index.html" class="nav-link">优惠券</a>
+    <header class="tz-header" data-root="">
+    <div class="container tz-header-inner">
+      <a href="index.html" class="tz-brand">
+        <span class="tz-brand-mark" aria-hidden="true">◈</span>
+        <span>梯子指南</span>
+      </a>
+
+      <nav class="tz-nav" aria-label="主导航">
+        <a href="index.html" class="tz-nav-link">首页</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            梯子推荐 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="topics/index.html" class="tz-dropdown-item" role="menuitem">梯子推荐与选购指南<span>按使用需求快速定位方案</span></a>
+            <a href="topics/airport-recommendation.html" class="tz-dropdown-item" role="menuitem">稳定机场推荐总览<span>专线梯队与运营商适配</span></a>
+            <a href="topics/streaming-ai-unlock.html" class="tz-dropdown-item" role="menuitem">AI 工具与海外影音网络<span>ChatGPT、Claude 与流媒体</span></a>
+            <a href="topics/cheap-backup-nodes.html" class="tz-dropdown-item" role="menuitem">低价套餐与备用网络<span>月付入门与不限时按量</span></a>
+          </div>
+        </div>
+
+        <a href="reviews/index.html" class="tz-nav-link">机场评测</a>
+        <a href="coupons/index.html" class="tz-nav-link">套餐与优惠</a>
+
+        <div class="tz-dropdown">
+          <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
+            教程与知识 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
+          </button>
+          <div class="tz-dropdown-menu" role="menu">
+            <a href="kb/index.html" class="tz-dropdown-item" role="menuitem">客户端教程与知识库<span>Win / Mac / iOS / Android / 软路由</span></a>
+            <a href="posts/index.html" class="tz-dropdown-item" role="menuitem">网络知识与协议对比<span>IPLC / IEPL / Hysteria2 科普</span></a>
+            <a href="docs/index.html" class="tz-dropdown-item" role="menuitem">文档与故障排查<span>超时、DNS 污染与配置手册</span></a>
+            <a href="ai-tools/index.html" class="tz-dropdown-item" role="menuitem">AI 工具导航<span>常用海外效率工具直达</span></a>
+          </div>
+        </div>
+
+        <a href="faq/index.html" class="tz-nav-link">常见问题</a>
       </nav>
-      <div class="header-status-box"><span class="patina-dot"></span><span>全站地图索引</span></div>
+
+      <div class="tz-header-actions">
+        <button type="button" class="tz-search-trigger" id="tzSearchBtn" aria-label="站内搜索">
+          <span aria-hidden="true">⌕</span>
+          <span class="tz-search-label">搜索站内内容</span>
+        </button>
+        <button type="button" class="tz-mobile-toggle" id="tzMobileToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="tzMobileDrawer">
+          ☰
+        </button>
+      </div>
     </div>
   </header>
+
+  <div class="tz-drawer-backdrop" id="tzDrawerBackdrop"></div>
+  <aside class="tz-drawer" id="tzMobileDrawer" aria-label="移动端导航菜单">
+    <div class="tz-drawer-header">
+      <a href="index.html" class="tz-brand"><span class="tz-brand-mark">◈</span><span>梯子指南</span></a>
+      <button type="button" class="tz-drawer-close" id="tzDrawerClose" aria-label="关闭菜单">✕</button>
+    </div>
+    <a href="index.html" class="tz-drawer-link">首页</a>
+    <a href="topics/index.html" class="tz-drawer-link">梯子推荐与选购指南</a>
+    <a href="reviews/index.html" class="tz-drawer-link">机场评测列表</a>
+    <a href="coupons/index.html" class="tz-drawer-link">套餐与优惠码</a>
+    <div class="tz-drawer-group-title">教程与科普</div>
+    <a href="kb/index.html" class="tz-drawer-link">客户端教程与知识库</a>
+    <a href="posts/index.html" class="tz-drawer-link">线路与协议科普文章</a>
+    <a href="docs/index.html" class="tz-drawer-link">文档与故障排查</a>
+    <a href="ai-tools/index.html" class="tz-drawer-link">AI 工具导航</a>
+    <div class="tz-drawer-group-title">帮助与站点</div>
+    <a href="faq/index.html" class="tz-drawer-link">常见问题 FAQ</a>
+    <a href="about/index.html" class="tz-drawer-link">关于梯子指南</a>
+  </aside>
+
+  <div class="tz-search-modal" id="tzSearchModal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="tz-search-dialog">
+      <div class="tz-search-input-wrap">
+        <span aria-hidden="true" style="color:var(--accent-emerald);">⌕</span>
+        <input type="search" id="tzSearchInput" placeholder="输入关键词：如 快狸、极连云、Clash、软路由、优惠码..." autocomplete="off">
+        <button type="button" class="tz-drawer-close" id="tzSearchClose" aria-label="关闭搜索">✕</button>
+      </div>
+      <div class="tz-search-results" id="tzSearchResults"></div>
+    </div>
+  </div>
 
   <main class="site-section">
     <div class="container" style="max-width:1020px;">
@@ -45,42 +113,41 @@
       </div>
       <div style="margin-top:28px;">
       <section style='margin-bottom:32px;'>
-        <h2 style='font-size:1.2rem; color:var(--accent-verdigris); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>核心入口与专题集群 (5)</h2>
+        <h2 style='font-size:1.2rem; color:var(--accent-emerald); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>首页与选购指南 (5)</h2>
         <ul style='list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:10px; font-size:0.88rem;'>
-          <li>• <a href='index.html' style='color:var(--text-primary);'>2026 稳定机场推荐与梯子指南：IPLC/IEPL专线实测、科学上网与AI流媒体加速</a></li>
+          <li>• <a href='index.html' style='color:var(--text-primary);'>2026梯子推荐与机场测评｜稳定机场排行榜及2027选购指南 - 梯子指南</a></li>
           <li>• <a href='topics/airport-recommendation.html' style='color:var(--text-primary);'>2026 稳定机场推荐与科学上网梯子选购总览：IPLC/IEPL专线梯队与防跑路准则</a></li>
           <li>• <a href='topics/cheap-backup-nodes.html' style='color:var(--text-primary);'>便宜好用的性价比机场与不限时按量备用节点专题：月付10元以内精选</a></li>
-          <li>• <a href='topics/index.html' style='color:var(--text-primary);'>核心大词专题中枢：2026 机场推荐、AI流媒体解锁、便宜备用与专线协议集群</a></li>
+          <li>• <a href='topics/index.html' style='color:var(--text-primary);'>梯子推荐与选购指南：2026 机场推荐、AI流媒体解锁、便宜备用与专线协议集群</a></li>
           <li>• <a href='topics/streaming-ai-unlock.html' style='color:var(--text-primary);'>ChatGPT/Claude AI 专用机场与 Netflix/Disney+ 流媒体原生解锁专题</a></li>
         </ul>
       </section>
       <section style='margin-bottom:32px;'>
-        <h2 style='font-size:1.2rem; color:var(--accent-verdigris); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>深度机场评测 (17+) (19)</h2>
+        <h2 style='font-size:1.2rem; color:var(--accent-emerald); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>机场评测档案 (16) (17)</h2>
         <ul style='list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:10px; font-size:0.88rem;'>
-          <li>• <a href='reviews/aurora-review.html' style='color:var(--text-primary);'>极光云 (Aurora Express) 专线架构与晚高峰性能深度评估报告</a></li>
           <li>• <a href='reviews/dalao-review.html' style='color:var(--text-primary);'>大佬云 (DaLao) BGP中转与IEPL备用线路高性价比深度测评</a></li>
           <li>• <a href='reviews/edgenova-review.html' style='color:var(--text-primary);'>边缘节点 (EdgeNova) 全内网 IPLC 专线架构深度评估报告</a></li>
           <li>• <a href='reviews/flashleap-review.html' style='color:var(--text-primary);'>闪跃加速 (FlashLeap) 全内网IEPL专线与晚高峰性能深度测评</a></li>
           <li>• <a href='reviews/guangnian-review.html' style='color:var(--text-primary);'>光年梯 (GuangNian) IEPL专线深度评估报告</a></li>
           <li>• <a href='reviews/huanqiu-review.html' style='color:var(--text-primary);'>环球梯 (HuanQiu) VLESS纯专线与全球原生IP解锁深度测评</a></li>
-          <li>• <a href='reviews/index.html' style='color:var(--text-primary);'>2026 优质机场综合评测榜单与多维筛选推荐</a></li>
+          <li>• <a href='reviews/index.html' style='color:var(--text-primary);'>机场深度评测与套餐对比</a></li>
           <li>• <a href='reviews/jilian-review.html' style='color:var(--text-primary);'>极连云 (JiLian) 低门槛IPLC专线深度评测</a></li>
           <li>• <a href='reviews/kosing-review.html' style='color:var(--text-primary);'>可信云 (Kosing) IEPL/IPLC 专线深度评估报告</a></li>
-          <li>• <a href='reviews/kuaili-review.html' style='color:var(--text-primary);'>快狸 (KuaiLi) 专线架构与晚高峰性能深度评估报告</a></li>
+          <li>• <a href='reviews/kuaili-review.html' style='color:var(--text-primary);'>快狸 (KuaiLi) 机场完整评测与狸系八款套餐价格详解：月付、年付、永久流量与美国静态家宽</a></li>
           <li>• <a href='reviews/kunpeng-review.html' style='color:var(--text-primary);'>鲲鹏加速 (KunPeng) BGP中转深度评测</a></li>
           <li>• <a href='reviews/liulian-review.html' style='color:var(--text-primary);'>榴莲云 (LiuLian) 低延迟BGP与高性价比大流量专线深度测评</a></li>
           <li>• <a href='reviews/shandianshu-review.html' style='color:var(--text-primary);'>闪电鼠 (ShanDianShu) 高速专线与4K/8K视频流媒体深度测评</a></li>
           <li>• <a href='reviews/shenxing-review.html' style='color:var(--text-primary);'>神行加速 (ShenXing) 大带宽IEPL物理专线与跨境办公实战测评</a></li>
           <li>• <a href='reviews/shunyun-review.html' style='color:var(--text-primary);'>瞬云 (SYCloud) 按量不限时专线深度评测</a></li>
           <li>• <a href='reviews/speedworld-review.html' style='color:var(--text-primary);'>速界 (SpeedWorld) BGP+专线深度评估报告</a></li>
-          <li>• <a href='reviews/starlight-review.html' style='color:var(--text-primary);'>星尘轻量云 (Starlight) 评测：0.45元/G永久按量流量包与轻量出海实测</a></li>
           <li>• <a href='reviews/yunjiexian-review.html' style='color:var(--text-primary);'>云界线 (YunJieXian) 全内网IPLC与永久有效流量包深度评测</a></li>
           <li>• <a href='reviews/yuntu-review.html' style='color:var(--text-primary);'>云图 (YunTu) Hysteria2专线深度评测</a></li>
         </ul>
       </section>
       <section style='margin-bottom:32px;'>
-        <h2 style='font-size:1.2rem; color:var(--accent-verdigris); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>横评与技术科普文章 (9)</h2>
+        <h2 style='font-size:1.2rem; color:var(--accent-emerald); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>协议对比与消费科普 (12)</h2>
         <ul style='list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:10px; font-size:0.88rem;'>
+          <li>• <a href='posts/2027-airport-buying-guide.html' style='color:var(--text-primary);'>2027 梯子推荐与机场选购指南：跨年续费与长期使用应该注意哪些问题？</a></li>
           <li>• <a href='posts/4k-smooth-playback.html' style='color:var(--text-primary);'>4K不卡顿的底层奥秘：跨境网络拥塞窗口机制、丢包重传与专线加速原理</a></li>
           <li>• <a href='posts/chatgpt-claude-accelerator.html' style='color:var(--text-primary);'>ChatGPT加速器与 Claude专用节点：告别 Access Denied，提升 Github 与谷歌搜索效率</a></li>
           <li>• <a href='posts/cheap-backup-airports.html' style='color:var(--text-primary);'>便宜好用的性价比机场推荐：月付10元以内与不限时按量付费备用节点盘点</a></li>
@@ -89,11 +156,13 @@
           <li>• <a href='posts/index.html' style='color:var(--text-primary);'>网络技术科普文章与跨境协议深度解析 (/posts/)</a></li>
           <li>• <a href='posts/iplc-vs-iepl-explained.html' style='color:var(--text-primary);'>专线机场完全指南：深入剖析 IPLC 与 IEPL 的物理架构差异、抗封锁原理与选线逻辑</a></li>
           <li>• <a href='posts/iplc-vs-iepl-vs-bgp-transit.html' style='color:var(--text-primary);'>2026 机场线路架构横评：IPLC 内网专线 vs IEPL 以太网专线 vs BGP 公网中转实测对比</a></li>
+          <li>• <a href='posts/monthly-yearly-onetime-comparison.html' style='color:var(--text-primary);'>机场月付、年付和一次性套餐有什么区别？真实费用对照与长期成本计算</a></li>
           <li>• <a href='posts/netflix-disney-unlock.html' style='color:var(--text-primary);'>Netflix机场与 Disney+ 观看实战：住宅原生 IP、广播 IP 鉴别与 TikTok 养号指南</a></li>
+          <li>• <a href='posts/traffic-usage-calculator-guide.html' style='color:var(--text-primary);'>每月 100GB、200GB、500GB 机场流量够用多久？分场景流量估算指南</a></li>
         </ul>
       </section>
       <section style='margin-bottom:32px;'>
-        <h2 style='font-size:1.2rem; color:var(--accent-verdigris); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>全平台客户端与风控知识库 (17)</h2>
+        <h2 style='font-size:1.2rem; color:var(--accent-emerald); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>客户端与网络知识库 (21)</h2>
         <ul style='list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:10px; font-size:0.88rem;'>
           <li>• <a href='kb/airport-audit-privacy.html' style='color:var(--text-primary);'>机场审计与日志是什么？“无审计机场”的隐私边界与安全核验</a></li>
           <li>• <a href='kb/airport-vs-vpn.html' style='color:var(--text-primary);'>机场和 VPN 有什么区别？协议、客户端与隐私责任一次讲清</a></li>
@@ -101,21 +170,25 @@
           <li>• <a href='kb/chatgpt-claude-ip-risk-control.html' style='color:var(--text-primary);'>ChatGPT 与 Claude 封号降智与 IP 风控全解：纯净住宅 IP、家宽双 ISP 与防风控配置指南</a></li>
           <li>• <a href='kb/clash-nodes-management.html' style='color:var(--text-primary);'>Clash 节点筛选与策略组进阶：自动测速故障切换与住宅原生节点绑定工程</a></li>
           <li>• <a href='kb/dns-leak-protection.html' style='color:var(--text-primary);'>DNS 泄漏与污染终极防御指南：DoH/DoT 加密配置与 Fake-IP/TUN 模式网络安全工程</a></li>
+          <li>• <a href='kb/first-time-airport-guide.html' style='color:var(--text-primary);'>第一次购买机场怎么选？从套餐价格、流量额度到客户端使用的完整指南</a></li>
           <li>• <a href='kb/free-nodes-security.html' style='color:var(--text-primary);'>免费节点靠谱吗？免费科学上网节点的安全性与稳定性全面检查</a></li>
           <li>• <a href='kb/hk-nodes-guide.html' style='color:var(--text-primary);'>香港机场节点怎么选？低延迟、入口拥塞与出口用途深度拆解</a></li>
-          <li>• <a href='kb/index.html' style='color:var(--text-primary);'>知识库与全平台客户端配置指南 (/kb/)</a></li>
+          <li>• <a href='kb/hotspot-works-broadband-fails.html' style='color:var(--text-primary);'>手机热点可以连接，家庭宽带却无法使用机场怎么办？逐步排查指南</a></li>
+          <li>• <a href='kb/index.html' style='color:var(--text-primary);'>客户端教程与网络知识库：新手入门、套餐流量、线路原理与故障排查</a></li>
           <li>• <a href='kb/ios-shadowrocket.html' style='color:var(--text-primary);'>iOS小火箭 (Shadowrocket) 零基础图文教程：正版下载、一键订阅与规则配置</a></li>
+          <li>• <a href='kb/low-ping-slow-speed-explained.html' style='color:var(--text-primary);'>为什么机场节点延迟很低，实际下载速度却很慢？延迟与吞吐量解析</a></li>
           <li>• <a href='kb/mac-clash.html' style='color:var(--text-primary);'>Mac机场客户端全解析：Clash Verge / Mihomo Party 规则分流与 DNS 泄露解决</a></li>
           <li>• <a href='kb/node-selection-framework.html' style='color:var(--text-primary);'>2026 高速机场节点怎么选？协议、专线与科学上网节点全景总览</a></li>
           <li>• <a href='kb/peak-hours-congestion.html' style='color:var(--text-primary);'>晚高峰科学上网节点为什么变慢？拥塞、丢包与复测方法</a></li>
           <li>• <a href='kb/router-openwrt-proxy-guide.html' style='color:var(--text-primary);'>软路由与 OpenWrt 透明代理实战指南：旁路由拓扑、OpenClash/HomeProxy 配置与全家设备无感科学上网</a></li>
           <li>• <a href='kb/subscription-address-guide.html' style='color:var(--text-primary);'>订阅地址完全指南：订阅转换原理、防投毒安全审计与更新报错解决</a></li>
+          <li>• <a href='kb/traffic-multiplier-explained.html' style='color:var(--text-primary);'>机场流量倍率是什么意思？0.5倍、1倍和2倍如何扣除流量详解</a></li>
           <li>• <a href='kb/v2rayng-tutorial.html' style='color:var(--text-primary);'>V2RayNG 零基础配置全解：协议手动添加与订阅更新报错排查</a></li>
           <li>• <a href='kb/windows-accelerator.html' style='color:var(--text-primary);'>Windows加速器配置教程：Clash Verge Rev 内存占用优化与 TUN 虚拟网卡实战</a></li>
         </ul>
       </section>
       <section style='margin-bottom:32px;'>
-        <h2 style='font-size:1.2rem; color:var(--accent-verdigris); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>官方文档与故障排查 (5)</h2>
+        <h2 style='font-size:1.2rem; color:var(--accent-emerald); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>文档与故障排查 (5)</h2>
         <ul style='list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:10px; font-size:0.88rem;'>
           <li>• <a href='docs/index.html' style='color:var(--text-primary);'>网络技术知识库与客户端全套配置教程 (2026 Wiki)</a></li>
           <li>• <a href='docs/protocols/iplc-vs-iepl-guide.html' style='color:var(--text-primary);'>为什么你的梯子晚高峰总卡顿？从 IPLC 专线与普通 BGP/公网中继技术原理说起</a></li>
@@ -125,9 +198,9 @@
         </ul>
       </section>
       <section style='margin-bottom:32px;'>
-        <h2 style='font-size:1.2rem; color:var(--accent-verdigris); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>工具、优惠券、FAQ 与站点信息 (7)</h2>
+        <h2 style='font-size:1.2rem; color:var(--accent-emerald); border-bottom:1px solid var(--border-patina); padding-bottom:8px; margin-bottom:14px;'>优惠码、工具、FAQ 与站点信息 (7)</h2>
         <ul style='list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:10px; font-size:0.88rem;'>
-          <li>• <a href='about/index.html' style='color:var(--text-primary);'>关于本站、评测准则与联系方式 (/about/)</a></li>
+          <li>• <a href='about/index.html' style='color:var(--text-primary);'>关于梯子指南、资料整理说明与联系方式</a></li>
           <li>• <a href='about/prompt-library.html' style='color:var(--text-primary);'>博客运营 5 维实操级 AI 提示词库 (Prompt Hub)</a></li>
           <li>• <a href='ai-tools/index.html' style='color:var(--text-primary);'>AI 工具导航：对话、编程、绘图、视频与办公工具合集</a></li>
           <li>• <a href='coupons/index.html' style='color:var(--text-primary);'>2026 最新机场优惠券与限时折扣码归纳 (/coupons/)</a></li>
@@ -136,16 +209,61 @@
           <li>• <a href='privacy/index.html' style='color:var(--text-primary);'>法律与隐私条款 (Privacy Policy & Legal Terms)</a></li>
         </ul>
       </section>
-
       </div>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-bottom-bar">
-      <div>© 2026 梯子指南. 全站内容导航.</div>
-      <a href="sitemap.xml" style="color:var(--accent-verdigris);">XML Sitemap →</a>
+    <footer class="tz-footer">
+    <div class="container">
+      <div class="tz-footer-grid">
+        <div>
+          <a href="index.html" class="tz-brand" style="margin-bottom:12px;">
+            <span class="tz-brand-mark" aria-hidden="true">◈</span>
+            <span>梯子指南</span>
+          </a>
+          <p style="font-size:0.86rem; line-height:1.75; color:var(--text-muted); margin-top:10px;">
+            梯子指南（tizizhan.org）整理主流机场套餐资料、线路架构对比、全平台客户端配置教程与常见网络排错指南，帮助读者理性对比并选择适合自己的网络服务。
+          </p>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">核心栏目</div>
+          <ul class="tz-footer-links">
+            <li><a href="topics/index.html">梯子推荐与选购指南</a></li>
+            <li><a href="reviews/index.html">机场深度评测</a></li>
+            <li><a href="coupons/index.html">套餐与优惠码</a></li>
+            <li><a href="ai-tools/index.html">AI 工具导航</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">教程与知识</div>
+          <ul class="tz-footer-links">
+            <li><a href="kb/index.html">客户端配置知识库</a></li>
+            <li><a href="posts/index.html">线路与协议对比文章</a></li>
+            <li><a href="docs/index.html">故障排查手册</a></li>
+            <li><a href="faq/index.html">常见问题 FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="tz-footer-title">站点信息</div>
+          <ul class="tz-footer-links">
+            <li><a href="about/index.html">关于梯子指南</a></li>
+            <li><a href="privacy/index.html">隐私与免责条款</a></li>
+            <li><a href="links/index.html">友情链接</a></li>
+            <li><a href="sitemap.html">全站导航地图</a></li>
+            <li><a href="feed.xml">RSS 订阅</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tz-footer-bottom">
+        <div>© 2026 梯子指南 (tizizhan.org). 内容仅供网络技术学习与合规跨境办公参考。</div>
+        <div><a href="about/index.html#affiliate" style="color:var(--accent-emerald);">推广关系披露与更新说明 →</a></div>
+      </div>
     </div>
   </footer>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
