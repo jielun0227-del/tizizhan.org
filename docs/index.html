@@ -3,39 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>网络技术知识库与客户端全套配置教程 (2026 Wiki) | 梯子指南</title>
-  <meta name="description" content="梯子指南官方文档中心：系统汇总Shadowrocket小火箭、Clash Verge Rev、Sing-box与Surge等跨平台客户端配置手册，深入解析IPLC/IEPL专线与现代代理协议底层原理，并提供节点超时、DNS污染排错全套解决方案，帮助用户构建安全、稳定、高速且规范的现代化跨国网络环境。">
+  <title>客户端配置文档、协议原理与故障排查中心 | 梯子指南</title>
+  <meta name="description" content="梯子指南文档与故障排查中心：汇总 Shadowrocket 小火箭、Clash Verge Rev 等跨平台客户端配置手册，解析 IPLC/IEPL 专线原理，并提供节点超时、宽带受限与 DNS 污染排查解决方案。">
   <link rel="canonical" href="https://tizizhan.org/docs/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="alternate" type="application/rss+xml" title="梯子指南 RSS" href="https://tizizhan.org/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="梯子指南">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="网络技术知识库与客户端全套配置教程 (2026 Wiki) | 梯子指南">
-  <meta property="og:description" content="梯子指南官方文档中心：系统汇总Shadowrocket小火箭、Clash Verge Rev、Sing-box与Surge等跨平台客户端配置手册，深入解析IPLC/IEPL专线与现代代理协议底层原理，并提供节点超时、DNS污染排错全套解决方案，帮助用户构建安全、稳定、高速且规范的现代化跨国网络环境。">
+  <meta property="og:title" content="客户端配置文档、协议原理与故障排查中心 | 梯子指南">
+  <meta property="og:description" content="汇总 Shadowrocket 小火箭、Clash Verge Rev 客户端配置手册、IPLC/IEPL 专线原理与常见网络故障排查指南。">
   <meta property="og:url" content="https://tizizhan.org/docs/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="网络技术知识库与客户端全套配置教程 (2026 Wiki) | 梯子指南">
-  <meta name="twitter:description" content="梯子指南官方文档中心：系统汇总Shadowrocket小火箭、Clash Verge Rev、Sing-box与Surge等跨平台客户端配置手册，深入解析IPLC/IEPL专线与现代代理协议底层原理，并提供节点超时、DNS污染排错全套解决方案，帮助用户构建安全、稳定、高速且规范的现代化跨国网络环境。">  <link rel="alternate" type="application/rss+xml" title="梯子指南 RSS" href="https://tizizhan.org/feed.xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizizhan.org/"},{"@type":"ListItem","position":2,"name":"文档中心","item":"https://tizizhan.org/docs/"}]},{"@type":"CollectionPage","name":"网络技术知识库与客户端全套配置教程 (2026 Wiki) | 梯子指南","description":"梯子指南官方文档中心：系统汇总Shadowrocket小火箭、Clash Verge Rev、Sing-box与Surge等跨平台客户端配置手册，深入解析IPLC/IEPL专线与现代代理协议底层原理，并提供节点超时、DNS污染排错全套解决方案，帮助用户构建安全、稳定、高速且规范的现代化跨国网络环境。","url":"https://tizizhan.org/docs/","inLanguage":"zh-CN"}]}
+  {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://tizizhan.org/"},{"@type":"ListItem","position":2,"name":"文档与故障排查","item":"https://tizizhan.org/docs/"}]},{"@type":"CollectionPage","name":"客户端配置文档、协议原理与故障排查中心 | 梯子指南","description":"汇总 Shadowrocket 小火箭、Clash Verge Rev 客户端配置手册、IPLC/IEPL 专线原理与常见网络故障排查指南。","url":"https://tizizhan.org/docs/","inLanguage":"zh-CN"}]}
   </script>
 </head>
 <body>
-
-  <!-- Global Header -->
-    <header class="tz-header" data-root="../">
+  <header class="tz-header" data-root="../">
     <div class="container tz-header-inner">
       <a href="../index.html" class="tz-brand">
         <span class="tz-brand-mark" aria-hidden="true">◈</span>
         <span>梯子指南</span>
       </a>
-
       <nav class="tz-nav" aria-label="主导航">
         <a href="../index.html" class="tz-nav-link">首页</a>
-
         <div class="tz-dropdown">
           <button type="button" class="tz-drop-trigger" aria-expanded="false" aria-haspopup="true">
             梯子推荐 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
@@ -47,10 +39,8 @@
             <a href="../topics/cheap-backup-nodes.html" class="tz-dropdown-item" role="menuitem">低价套餐与备用网络<span>月付入门与不限时按量</span></a>
           </div>
         </div>
-
         <a href="../reviews/index.html" class="tz-nav-link">机场评测</a>
         <a href="../coupons/index.html" class="tz-nav-link">套餐与优惠</a>
-
         <div class="tz-dropdown">
           <button type="button" class="tz-drop-trigger active" aria-expanded="false" aria-haspopup="true">
             教程与知识 <span aria-hidden="true" style="font-size:0.72rem; opacity:0.75;">▾</span>
@@ -62,18 +52,14 @@
             <a href="../ai-tools/index.html" class="tz-dropdown-item" role="menuitem">AI 工具导航<span>常用海外效率工具直达</span></a>
           </div>
         </div>
-
         <a href="../faq/index.html" class="tz-nav-link">常见问题</a>
       </nav>
-
       <div class="tz-header-actions">
         <button type="button" class="tz-search-trigger" id="tzSearchBtn" aria-label="站内搜索">
           <span aria-hidden="true">⌕</span>
           <span class="tz-search-label">搜索站内内容</span>
         </button>
-        <button type="button" class="tz-mobile-toggle" id="tzMobileToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="tzMobileDrawer">
-          ☰
-        </button>
+        <button type="button" class="tz-mobile-toggle" id="tzMobileToggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="tzMobileDrawer">☰</button>
       </div>
     </div>
   </header>
@@ -109,106 +95,119 @@
     </div>
   </div>
 
-  <!-- Hero -->
   <section class="article-hero">
     <div class="container">
       <div class="breadcrumbs">
-        <a href="../index.html">首页</a> <span>/</span> <span>技术知识库 (Wiki)</span>
+        <a href="../index.html">首页</a> <span>/</span> <span>文档与故障排查</span>
       </div>
-      <h1 class="article-title">网络加速知识库、客户端教程与排错中心</h1>
+      <h1 class="article-title">客户端配置文档、协议原理与故障排查中心</h1>
       <p class="section-desc" style="max-width: 800px;">
-        从零基础客户端安装配置，到前沿代理协议原理解读与连接故障排查。助力用户打造高可用出海网络，同时吸收长尾技术搜索流量。
+        汇总 Windows、macOS、iOS 与 Android 主流代理客户端配置手册，深入拆解 IPLC/IEPL 专线原理，并提供节点超时、宽带异常与 DNS 污染等常见故障的实用排查清单。
       </p>
     </div>
   </section>
 
-  <main class="section">
+  <main class="section" style="padding: 40px 0 64px;">
     <div class="container">
-      
-      <!-- Category 1: Client Tutorials -->
-      <div style="margin-bottom: 56px;">
-        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
-          <span style="font-size: 1.8rem;">📱</span>
+      <div style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 22px;">
+          <span style="font-size: 1.6rem;" aria-hidden="true">📱</span>
           <div>
-            <h2 style="font-size: 1.5rem; color: #fff; margin-bottom: 4px;">全平台客户端零基础配置教程</h2>
+            <h2 style="font-size: 1.45rem; color: var(--text-primary); margin: 0 0 4px;">全平台客户端零基础配置教程</h2>
             <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">涵盖 iOS、Windows、macOS、Android 主流代理软件新手指南</p>
           </div>
         </div>
 
         <div class="tutorials-grid">
           <div class="tutorial-card">
-            <div class="tut-icon">🚀</div>
+            <div class="tut-icon" aria-hidden="true">🚀</div>
             <div class="tut-content">
               <span class="tut-category">iOS (iPhone / iPad)</span>
-              <h3 class="tut-title"><a href="tutorials/shadowrocket-guide.html">2026 最新 Shadowrocket (小火箭) 零基础新手导入与分流规则配置教程</a></h3>
-              <p class="tut-desc">教你正确下载美区小火箭，一键订阅及手动节点导入、规则模式分流与 ChatGPT 避坑设置。</p>
-              <div class="tut-meta"><span>更新于 2026-10</span> <span>阅读量 4.8w</span></div>
+              <h3 class="tut-title"><a href="tutorials/shadowrocket-guide.html">Shadowrocket (小火箭) 零基础新手导入与分流规则配置教程</a></h3>
+              <p class="tut-desc">详述美区 Apple ID 获取正版小火箭、一键订阅及手动节点导入、规则模式分流与 ChatGPT 访问设置。</p>
+              <div class="tut-meta"><span>更新于 2026-12</span><span>iOS 配置手册</span></div>
             </div>
           </div>
 
           <div class="tutorial-card">
-            <div class="tut-icon">💻</div>
+            <div class="tut-icon" aria-hidden="true">💻</div>
             <div class="tut-content">
               <span class="tut-category">Windows & macOS</span>
-              <h3 class="tut-title"><a href="tutorials/clash-verge-tutorial.html">Clash Verge Rev 零基础实战：Meta/Mihomo 内核与 TUN 虚拟网卡配置</a></h3>
-              <p class="tut-desc">告别已废弃的 Clash for Windows，拥抱新一代跨平台客户端，解决本地 DNS 泄露与网卡冲突。</p>
-              <div class="tut-meta"><span>更新于 2026-10</span> <span>阅读量 3.9w</span></div>
+              <h3 class="tut-title"><a href="tutorials/clash-verge-tutorial.html">Clash Verge Rev 零基础实战：Mihomo 内核与 TUN 虚拟网卡配置</a></h3>
+              <p class="tut-desc">替代已停止维护的 Clash for Windows，掌握跨平台桌面端配置，解决本地 DNS 泄露与端口冲突。</p>
+              <div class="tut-meta"><span>更新于 2026-12</span><span>桌面端实战</span></div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Category 2: Protocols & Technical Deep Dive -->
-      <div style="margin-bottom: 56px;">
-        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
-          <span style="font-size: 1.8rem;">🔬</span>
+      <div style="margin-bottom: 52px;">
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 22px;">
+          <span style="font-size: 1.6rem;" aria-hidden="true">🔬</span>
           <div>
-            <h2 style="font-size: 1.5rem; color: #fff; margin-bottom: 4px;">协议科普与网络技术深度解析</h2>
-            <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">揭秘跨境骨干网、IPLC/IEPL 物理专线与新一代 UDP 协议</p>
+            <h2 style="font-size: 1.45rem; color: var(--text-primary); margin: 0 0 4px;">协议科普与网络技术深度解析</h2>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">解析跨境骨干网、IPLC/IEPL 物理专线、延迟与吞吐量核心原理</p>
           </div>
         </div>
 
         <div class="tutorials-grid">
           <div class="tutorial-card">
-            <div class="tut-icon">⚡</div>
+            <div class="tut-icon" aria-hidden="true">⚡</div>
             <div class="tut-content">
               <span class="tut-category">物理专线 vs 公网中继</span>
-              <h3 class="tut-title"><a href="protocols/iplc-vs-iepl-guide.html">为什么你的梯子晚高峰总卡顿？从 IPLC 专线与普通 BGP/公网中继的技术原理说起</a></h3>
-              <p class="tut-desc">剖析晚高峰骨干网 QoS 限速机制与 TCP 拥塞重传，详尽数据表格对比延迟、抗封锁能力与成本。</p>
-              <div class="tut-meta"><span>长文精读</span> <span>技术硬核</span></div>
+              <h3 class="tut-title"><a href="protocols/iplc-vs-iepl-guide.html">为什么晚高峰总卡顿？从 IPLC/IEPL 专线与普通 BGP 中继原理说起</a></h3>
+              <p class="tut-desc">剖析晚高峰国际出口拥塞与 TCP 丢包重传机制，客观对比不同线路架构的延迟表现与成本差异。</p>
+              <div class="tut-meta"><span>长文精读</span><span>线路原理</span></div>
+            </div>
+          </div>
+
+          <div class="tutorial-card">
+            <div class="tut-icon" aria-hidden="true">📊</div>
+            <div class="tut-content">
+              <span class="tut-category">延迟与吞吐量</span>
+              <h3 class="tut-title"><a href="../kb/low-ping-slow-speed-explained.html">为什么机场节点延迟很低，实际下载速度却很慢？</a></h3>
+              <p class="tut-desc">图解 RTT 延迟与实际带宽的本质区别，提供 4 步可重复对照排查表，定位拥挤节点与本地 Wi-Fi 瓶颈。</p>
+              <div class="tut-meta"><span>更新于 2026-12</span><span>网络科普</span></div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Category 3: Troubleshooting -->
       <div>
-        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px;">
-          <span style="font-size: 1.8rem;">🛠️</span>
+        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 22px;">
+          <span style="font-size: 1.6rem;" aria-hidden="true">🛠️</span>
           <div>
-            <h2 style="font-size: 1.5rem; color: #fff; margin-bottom: 4px;">故障排错 (Troubleshooting)</h2>
-            <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">针对“节点超时”、“订阅更新失败”与“DNS 污染”高频搜索解答</p>
+            <h2 style="font-size: 1.45rem; color: var(--text-primary); margin: 0 0 4px;">常见故障排查清单</h2>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">针对节点超时、订阅更新失败、宽带受限与 DNS 污染的实操解决步骤</p>
           </div>
         </div>
 
         <div class="tutorials-grid">
           <div class="tutorial-card">
-            <div class="tut-icon">🔍</div>
+            <div class="tut-icon" aria-hidden="true">🔍</div>
             <div class="tut-content">
-              <span class="tut-category">紧急救治清单</span>
-              <h3 class="tut-title"><a href="troubleshooting/node-timeout-fix.html">节点全部超时、Ping 通但打不开网页？排查本地 DNS 污染与订阅无法刷新指南</a></h3>
-              <p class="tut-desc">系统时间偏差矫正、防火墙放行策略与安全可靠公共 DNS 配置（1.1.1.1 与 8.8.8.8）。</p>
-              <div class="tut-meta"><span>5 步排查清单</span> <span>快速解决</span></div>
+              <span class="tut-category">连接超时排查</span>
+              <h3 class="tut-title"><a href="troubleshooting/node-timeout-fix.html">节点全部超时、Ping 通但打不开网页？DNS 污染与订阅刷新排查指南</a></h3>
+              <p class="tut-desc">覆盖系统时间校准、防火墙放行、代理冲突清理与安全公共 DNS 配置全流程。</p>
+              <div class="tut-meta"><span>5 步排查清单</span><span>快速定位</span></div>
+            </div>
+          </div>
+
+          <div class="tutorial-card">
+            <div class="tut-icon" aria-hidden="true">📶</div>
+            <div class="tut-content">
+              <span class="tut-category">家庭宽带排错</span>
+              <h3 class="tut-title"><a href="../kb/hotspot-works-broadband-fails.html">手机热点可以连接，家庭宽带却无法使用机场怎么办？</a></h3>
+              <p class="tut-desc">拆解蜂窝网络与家庭宽带的 DNS/IPv6 差异，附 5 步流程图、多设备对照表与安全回退指引。</p>
+              <div class="tut-meta"><span>更新于 2026-12</span><span>宽带排错</span></div>
             </div>
           </div>
         </div>
       </div>
-
     </div>
   </main>
 
-  <!-- Global Footer -->
-    <footer class="tz-footer">
+  <footer class="tz-footer">
     <div class="container">
       <div class="tz-footer-grid">
         <div>
@@ -220,7 +219,6 @@
             梯子指南（tizizhan.org）整理主流机场套餐资料、线路架构对比、全平台客户端配置教程与常见网络排错指南，帮助读者理性对比并选择适合自己的网络服务。
           </p>
         </div>
-
         <div>
           <div class="tz-footer-title">核心栏目</div>
           <ul class="tz-footer-links">
@@ -230,7 +228,6 @@
             <li><a href="../ai-tools/index.html">AI 工具导航</a></li>
           </ul>
         </div>
-
         <div>
           <div class="tz-footer-title">教程与知识</div>
           <ul class="tz-footer-links">
@@ -240,7 +237,6 @@
             <li><a href="../faq/index.html">常见问题 FAQ</a></li>
           </ul>
         </div>
-
         <div>
           <div class="tz-footer-title">站点信息</div>
           <ul class="tz-footer-links">
@@ -252,14 +248,12 @@
           </ul>
         </div>
       </div>
-
       <div class="tz-footer-bottom">
         <div>© 2026 梯子指南 (tizizhan.org). 内容仅供网络技术学习与合规跨境办公参考。</div>
         <div><a href="../about/index.html#affiliate" style="color:var(--accent-emerald);">推广关系披露与更新说明 →</a></div>
       </div>
     </div>
   </footer>
-
   <script src="../assets/js/main.js"></script>
 </body>
 </html>
